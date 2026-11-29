@@ -51,6 +51,646 @@
       "source": "/brand-fronus",
       "destination": "/brands.html",
       "permanent": true
+    },
+    {
+      "source": "/aiko-665w.html",
+      "destination": "/product/aiko-665w.html",
+      "permanent": true
+    },
+    {
+      "source": "/astronergy-590w.html",
+      "destination": "/product/astronergy-590w.html",
+      "permanent": true
+    },
+    {
+      "source": "/bat-crown-10-24kwh.html",
+      "destination": "/product/bat-crown-10-24kwh.html",
+      "permanent": true
+    },
+    {
+      "source": "/bat-crown-16kwh.html",
+      "destination": "/product/bat-crown-16kwh.html",
+      "permanent": true
+    },
+    {
+      "source": "/bat-crown-5-12kwh-wall-mounted-24v.html",
+      "destination": "/product/bat-crown-5-12kwh-wall-mounted-24v.html",
+      "permanent": true
+    },
+    {
+      "source": "/bat-crown-5-12kwh-wall-mounted-48v.html",
+      "destination": "/product/bat-crown-5-12kwh-wall-mounted-48v.html",
+      "permanent": true
+    },
+    {
+      "source": "/bat-dyness-dl2-5-2-56kwh.html",
+      "destination": "/product/bat-dyness-dl2-5-2-56kwh.html",
+      "permanent": true
+    },
+    {
+      "source": "/bat-dyness-dl5-0c-5-12kwh.html",
+      "destination": "/product/bat-dyness-dl5-0c-5-12kwh.html",
+      "permanent": true
+    },
+    {
+      "source": "/bat-dyness-powerbox-g2-10-24kwh.html",
+      "destination": "/product/bat-dyness-powerbox-g2-10-24kwh.html",
+      "permanent": true
+    },
+    {
+      "source": "/bat-dyness-powerbrick-14-33kwh.html",
+      "destination": "/product/bat-dyness-powerbrick-14-33kwh.html",
+      "permanent": true
+    },
+    {
+      "source": "/bat-dyness-powerbrick-sc-16kwh.html",
+      "destination": "/product/bat-dyness-powerbrick-sc-16kwh.html",
+      "permanent": true
+    },
+    {
+      "source": "/bat-inverex-inv-lv10-6-10-65kwh.html",
+      "destination": "/product/bat-inverex-inv-lv10-6-10-65kwh.html",
+      "permanent": true
+    },
+    {
+      "source": "/bat-inverex-inv-lv2-6-2-66kwh.html",
+      "destination": "/product/bat-inverex-inv-lv2-6-2-66kwh.html",
+      "permanent": true
+    },
+    {
+      "source": "/bat-inverex-inv-lv5-3-5-32kwh.html",
+      "destination": "/product/bat-inverex-inv-lv5-3-5-32kwh.html",
+      "permanent": true
+    },
+    {
+      "source": "/bat-pylontech-fidus-plus-16kwh.html",
+      "destination": "/product/bat-pylontech-fidus-plus-16kwh.html",
+      "permanent": true
+    },
+    {
+      "source": "/bat-pylontech-force-h3-5-12kwh-hv.html",
+      "destination": "/product/bat-pylontech-force-h3-5-12kwh-hv.html",
+      "permanent": true
+    },
+    {
+      "source": "/bat-sofar-16kwh.html",
+      "destination": "/product/bat-sofar-16kwh.html",
+      "permanent": true
+    },
+    {
+      "source": "/bat-solis-intellihouse-5kwh.html",
+      "destination": "/product/bat-solis-intellihouse-5kwh.html",
+      "permanent": true
+    },
+    {
+      "source": "/bat-soluna-10k-pack-10-24kwh.html",
+      "destination": "/product/bat-soluna-10k-pack-10-24kwh.html",
+      "permanent": true
+    },
+    {
+      "source": "/bat-soluna-bes-5k-pack-5-12kwh.html",
+      "destination": "/product/bat-soluna-bes-5k-pack-5-12kwh.html",
+      "permanent": true
+    },
+    {
+      "source": "/bat-soluna-jupiter-32k-pack-32kwh.html",
+      "destination": "/product/bat-soluna-jupiter-32k-pack-32kwh.html",
+      "permanent": true
+    },
+    {
+      "source": "/bat-soluna-lyra-5k-5-12kwh.html",
+      "destination": "/product/bat-soluna-lyra-5k-5-12kwh.html",
+      "permanent": true
+    },
+    {
+      "source": "/bat-soluna-venus-16k-pack-16kwh.html",
+      "destination": "/product/bat-soluna-venus-16k-pack-16kwh.html",
+      "permanent": true
+    },
+    {
+      "source": "/canadian-585w.html",
+      "destination": "/product/canadian-585w.html",
+      "permanent": true
+    },
+    {
+      "source": "/canadian-615w.html",
+      "destination": "/product/canadian-615w.html",
+      "permanent": true
+    },
+    {
+      "source": "/canadian-630w-hjt.html",
+      "destination": "/product/canadian-630w-hjt.html",
+      "permanent": true
+    },
+    {
+      "source": "/goodwe-6kw.html",
+      "destination": "/product/goodwe-6kw.html",
+      "permanent": true
+    },
+    {
+      "source": "/goodwe-8kw.html",
+      "destination": "/product/goodwe-8kw.html",
+      "permanent": true
+    },
+    {
+      "source": "/hisel-51v.html",
+      "destination": "/product/hisel-51v.html",
+      "permanent": true
+    },
+    {
+      "source": "/itel-1-6kw-ip54.html",
+      "destination": "/product/itel-1-6kw-ip54.html",
+      "permanent": true
+    },
+    {
+      "source": "/itel-10-24kwh.html",
+      "destination": "/product/itel-10-24kwh.html",
+      "permanent": true
+    },
+    {
+      "source": "/itel-10kw-ip54.html",
+      "destination": "/product/itel-10kw-ip54.html",
+      "permanent": true
+    },
+    {
+      "source": "/itel-12kw-ip54.html",
+      "destination": "/product/itel-12kw-ip54.html",
+      "permanent": true
+    },
+    {
+      "source": "/itel-12v-100ah.html",
+      "destination": "/product/itel-12v-100ah.html",
+      "permanent": true
+    },
+    {
+      "source": "/itel-14kwh.html",
+      "destination": "/product/itel-14kwh.html",
+      "permanent": true
+    },
+    {
+      "source": "/itel-16kwh.html",
+      "destination": "/product/itel-16kwh.html",
+      "permanent": true
+    },
+    {
+      "source": "/itel-2-56kwh.html",
+      "destination": "/product/itel-2-56kwh.html",
+      "permanent": true
+    },
+    {
+      "source": "/itel-3kw-pro-ip54.html",
+      "destination": "/product/itel-3kw-pro-ip54.html",
+      "permanent": true
+    },
+    {
+      "source": "/itel-4kw-pro-ip54.html",
+      "destination": "/product/itel-4kw-pro-ip54.html",
+      "permanent": true
+    },
+    {
+      "source": "/itel-5-12kwh-24v.html",
+      "destination": "/product/itel-5-12kwh-24v.html",
+      "permanent": true
+    },
+    {
+      "source": "/itel-5-12kwh-51v.html",
+      "destination": "/product/itel-5-12kwh-51v.html",
+      "permanent": true
+    },
+    {
+      "source": "/itel-6kw-pro-ip54.html",
+      "destination": "/product/itel-6kw-pro-ip54.html",
+      "permanent": true
+    },
+    {
+      "source": "/itel-8kw-ip54.html",
+      "destination": "/product/itel-8kw-ip54.html",
+      "permanent": true
+    },
+    {
+      "source": "/itel-sparta-6-6kw.html",
+      "destination": "/product/itel-sparta-6-6kw.html",
+      "permanent": true
+    },
+    {
+      "source": "/ja-625w.html",
+      "destination": "/product/ja-625w.html",
+      "permanent": true
+    },
+    {
+      "source": "/jesko-585w.html",
+      "destination": "/product/jesko-585w.html",
+      "permanent": true
+    },
+    {
+      "source": "/jinko-645w.html",
+      "destination": "/product/jinko-645w.html",
+      "permanent": true
+    },
+    {
+      "source": "/knox-hv-base-100ah.html",
+      "destination": "/product/knox-hv-base-100ah.html",
+      "permanent": true
+    },
+    {
+      "source": "/knox-hv-base-52ah.html",
+      "destination": "/product/knox-hv-base-52ah.html",
+      "permanent": true
+    },
+    {
+      "source": "/knox-hv-box-100ah.html",
+      "destination": "/product/knox-hv-box-100ah.html",
+      "permanent": true
+    },
+    {
+      "source": "/knox-hv-box-52ah.html",
+      "destination": "/product/knox-hv-box-52ah.html",
+      "permanent": true
+    },
+    {
+      "source": "/knox-hv-pack-21kwh.html",
+      "destination": "/product/knox-hv-pack-21kwh.html",
+      "permanent": true
+    },
+    {
+      "source": "/knox-hv-pack-32kwh.html",
+      "destination": "/product/knox-hv-pack-32kwh.html",
+      "permanent": true
+    },
+    {
+      "source": "/knox-hv-pack-51kwh.html",
+      "destination": "/product/knox-hv-pack-51kwh.html",
+      "permanent": true
+    },
+    {
+      "source": "/knox-hv-pack-61kwh.html",
+      "destination": "/product/knox-hv-pack-61kwh.html",
+      "permanent": true
+    },
+    {
+      "source": "/knox-krypton-12002.html",
+      "destination": "/product/knox-krypton-12002.html",
+      "permanent": true
+    },
+    {
+      "source": "/knox-krypton-13002.html",
+      "destination": "/product/knox-krypton-13002.html",
+      "permanent": true
+    },
+    {
+      "source": "/knox-krypton-15002.html",
+      "destination": "/product/knox-krypton-15002.html",
+      "permanent": true
+    },
+    {
+      "source": "/knox-krypton-9055.html",
+      "destination": "/product/knox-krypton-9055.html",
+      "permanent": true
+    },
+    {
+      "source": "/knox-krypton-eco-6600.html",
+      "destination": "/product/knox-krypton-eco-6600.html",
+      "permanent": true
+    },
+    {
+      "source": "/knox-krypton-pv11008-8kw.html",
+      "destination": "/product/knox-krypton-pv11008-8kw.html",
+      "permanent": true
+    },
+    {
+      "source": "/knox-powerbase-10.html",
+      "destination": "/product/knox-powerbase-10.html",
+      "permanent": true
+    },
+    {
+      "source": "/knox-powerbase-16kwh.html",
+      "destination": "/product/knox-powerbase-16kwh.html",
+      "permanent": true
+    },
+    {
+      "source": "/knox-powerbase-32.html",
+      "destination": "/product/knox-powerbase-32.html",
+      "permanent": true
+    },
+    {
+      "source": "/knox-powerstack-10-hv.html",
+      "destination": "/product/knox-powerstack-10-hv.html",
+      "permanent": true
+    },
+    {
+      "source": "/knox-powerstack-5-hv.html",
+      "destination": "/product/knox-powerstack-5-hv.html",
+      "permanent": true
+    },
+    {
+      "source": "/knox-powerwall-3-0-24v.html",
+      "destination": "/product/knox-powerwall-3-0-24v.html",
+      "permanent": true
+    },
+    {
+      "source": "/knox-powerwall-4-15.html",
+      "destination": "/product/knox-powerwall-4-15.html",
+      "permanent": true
+    },
+    {
+      "source": "/knox-powerwall-6-0-51v.html",
+      "destination": "/product/knox-powerwall-6-0-51v.html",
+      "permanent": true
+    },
+    {
+      "source": "/knox-powerwall-6-11-51v.html",
+      "destination": "/product/knox-powerwall-6-11-51v.html",
+      "permanent": true
+    },
+    {
+      "source": "/knox-pv5000-4kw.html",
+      "destination": "/product/knox-pv5000-4kw.html",
+      "permanent": true
+    },
+    {
+      "source": "/knox-pv6500-4-5kw.html",
+      "destination": "/product/knox-pv6500-4-5kw.html",
+      "permanent": true
+    },
+    {
+      "source": "/knox-pv9000-6-2kw.html",
+      "destination": "/product/knox-pv9000-6-2kw.html",
+      "permanent": true
+    },
+    {
+      "source": "/knox-system-zapher-30kw-20kwh.html",
+      "destination": "/product/knox-system-zapher-30kw-20kwh.html",
+      "permanent": true
+    },
+    {
+      "source": "/knox-system-zapher-30kw-30kwh.html",
+      "destination": "/product/knox-system-zapher-30kw-30kwh.html",
+      "permanent": true
+    },
+    {
+      "source": "/knox-system-zapher-50kw-50kwh.html",
+      "destination": "/product/knox-system-zapher-50kw-50kwh.html",
+      "permanent": true
+    },
+    {
+      "source": "/knox-system-zapher-50kw-60kwh.html",
+      "destination": "/product/knox-system-zapher-50kw-60kwh.html",
+      "permanent": true
+    },
+    {
+      "source": "/knox-xenon-12066.html",
+      "destination": "/product/knox-xenon-12066.html",
+      "permanent": true
+    },
+    {
+      "source": "/knox-zapher-11-2kw.html",
+      "destination": "/product/knox-zapher-11-2kw.html",
+      "permanent": true
+    },
+    {
+      "source": "/knox-zapher-12kw-3p.html",
+      "destination": "/product/knox-zapher-12kw-3p.html",
+      "permanent": true
+    },
+    {
+      "source": "/knox-zapher-15kw-3p.html",
+      "destination": "/product/knox-zapher-15kw-3p.html",
+      "permanent": true
+    },
+    {
+      "source": "/knox-zapher-20kw-3p.html",
+      "destination": "/product/knox-zapher-20kw-3p.html",
+      "permanent": true
+    },
+    {
+      "source": "/knox-zapher-30kw-3p.html",
+      "destination": "/product/knox-zapher-30kw-3p.html",
+      "permanent": true
+    },
+    {
+      "source": "/knox-zapher-50kw-3p.html",
+      "destination": "/product/knox-zapher-50kw-3p.html",
+      "permanent": true
+    },
+    {
+      "source": "/knox-zapher-6-6kw.html",
+      "destination": "/product/knox-zapher-6-6kw.html",
+      "permanent": true
+    },
+    {
+      "source": "/knox-zapher-pv16000-9-2kw.html",
+      "destination": "/product/knox-zapher-pv16000-9-2kw.html",
+      "permanent": true
+    },
+    {
+      "source": "/knox-zynex-10kw.html",
+      "destination": "/product/knox-zynex-10kw.html",
+      "permanent": true
+    },
+    {
+      "source": "/knox-zynex-8kw.html",
+      "destination": "/product/knox-zynex-8kw.html",
+      "permanent": true
+    },
+    {
+      "source": "/longi-x10-645w-bifacial.html",
+      "destination": "/product/longi-x10-645w-bifacial.html",
+      "permanent": true
+    },
+    {
+      "source": "/maxpower-pvtech-1200.html",
+      "destination": "/product/maxpower-pvtech-1200.html",
+      "permanent": true
+    },
+    {
+      "source": "/maxpower-pvtech-3000-2kw.html",
+      "destination": "/product/maxpower-pvtech-3000-2kw.html",
+      "permanent": true
+    },
+    {
+      "source": "/maxpower-pvtech-5000-4kw.html",
+      "destination": "/product/maxpower-pvtech-5000-4kw.html",
+      "permanent": true
+    },
+    {
+      "source": "/maxpower-pvtech-6000-5kw.html",
+      "destination": "/product/maxpower-pvtech-6000-5kw.html",
+      "permanent": true
+    },
+    {
+      "source": "/ns-pv2000-1-6kw.html",
+      "destination": "/product/ns-pv2000-1-6kw.html",
+      "permanent": true
+    },
+    {
+      "source": "/photon-aero-10kw.html",
+      "destination": "/product/photon-aero-10kw.html",
+      "permanent": true
+    },
+    {
+      "source": "/photon-aero-12kw.html",
+      "destination": "/product/photon-aero-12kw.html",
+      "permanent": true
+    },
+    {
+      "source": "/photon-aero-5kw.html",
+      "destination": "/product/photon-aero-5kw.html",
+      "permanent": true
+    },
+    {
+      "source": "/photon-aero-6-5kw.html",
+      "destination": "/product/photon-aero-6-5kw.html",
+      "permanent": true
+    },
+    {
+      "source": "/photon-aero-8kw.html",
+      "destination": "/product/photon-aero-8kw.html",
+      "permanent": true
+    },
+    {
+      "source": "/photon-hpt-6kw-sp.html",
+      "destination": "/product/photon-hpt-6kw-sp.html",
+      "permanent": true
+    },
+    {
+      "source": "/photon-pi-eco-1-5kw.html",
+      "destination": "/product/photon-pi-eco-1-5kw.html",
+      "permanent": true
+    },
+    {
+      "source": "/photon-pi-eco-3-5kw.html",
+      "destination": "/product/photon-pi-eco-3-5kw.html",
+      "permanent": true
+    },
+    {
+      "source": "/photon-pi-eco-4-2kw.html",
+      "destination": "/product/photon-pi-eco-4-2kw.html",
+      "permanent": true
+    },
+    {
+      "source": "/photon-pi-eco-6-2kw.html",
+      "destination": "/product/photon-pi-eco-6-2kw.html",
+      "permanent": true
+    },
+    {
+      "source": "/photon-sth-10kw-sp.html",
+      "destination": "/product/photon-sth-10kw-sp.html",
+      "permanent": true
+    },
+    {
+      "source": "/photon-sth-12kw-sp.html",
+      "destination": "/product/photon-sth-12kw-sp.html",
+      "permanent": true
+    },
+    {
+      "source": "/photon-sth-15kw-tp.html",
+      "destination": "/product/photon-sth-15kw-tp.html",
+      "permanent": true
+    },
+    {
+      "source": "/photon-sth-20kw-tp.html",
+      "destination": "/product/photon-sth-20kw-tp.html",
+      "permanent": true
+    },
+    {
+      "source": "/photon-sth-8kw-sp.html",
+      "destination": "/product/photon-sth-8kw-sp.html",
+      "permanent": true
+    },
+    {
+      "source": "/photon-wallx-1-25kwh.html",
+      "destination": "/product/photon-wallx-1-25kwh.html",
+      "permanent": true
+    },
+    {
+      "source": "/photon-wallx-10-4kwh.html",
+      "destination": "/product/photon-wallx-10-4kwh.html",
+      "permanent": true
+    },
+    {
+      "source": "/photon-wallx-16kwh-pro.html",
+      "destination": "/product/photon-wallx-16kwh-pro.html",
+      "permanent": true
+    },
+    {
+      "source": "/photon-wallx-2-5kwh.html",
+      "destination": "/product/photon-wallx-2-5kwh.html",
+      "permanent": true
+    },
+    {
+      "source": "/photon-wallx-2-6kwh.html",
+      "destination": "/product/photon-wallx-2-6kwh.html",
+      "permanent": true
+    },
+    {
+      "source": "/photon-wallx-5-12kwh-pro.html",
+      "destination": "/product/photon-wallx-5-12kwh-pro.html",
+      "permanent": true
+    },
+    {
+      "source": "/photon-wallx-5-2kwh-24v.html",
+      "destination": "/product/photon-wallx-5-2kwh-24v.html",
+      "permanent": true
+    },
+    {
+      "source": "/photon-wallx-5-2kwh-51v.html",
+      "destination": "/product/photon-wallx-5-2kwh-51v.html",
+      "permanent": true
+    },
+    {
+      "source": "/pylontech-51v.html",
+      "destination": "/product/pylontech-51v.html",
+      "permanent": true
+    },
+    {
+      "source": "/pytes-51v.html",
+      "destination": "/product/pytes-51v.html",
+      "permanent": true
+    },
+    {
+      "source": "/risen-740w-hjt.html",
+      "destination": "/product/risen-740w-hjt.html",
+      "permanent": true
+    },
+    {
+      "source": "/royal-51v.html",
+      "destination": "/product/royal-51v.html",
+      "permanent": true
+    },
+    {
+      "source": "/sofar-16kw.html",
+      "destination": "/product/sofar-16kw.html",
+      "permanent": true
+    },
+    {
+      "source": "/sofar-51v.html",
+      "destination": "/product/sofar-51v.html",
+      "permanent": true
+    },
+    {
+      "source": "/sofar-5kw.html",
+      "destination": "/product/sofar-5kw.html",
+      "permanent": true
+    },
+    {
+      "source": "/solis-10kw.html",
+      "destination": "/product/solis-10kw.html",
+      "permanent": true
+    },
+    {
+      "source": "/solis-6kw.html",
+      "destination": "/product/solis-6kw.html",
+      "permanent": true
+    },
+    {
+      "source": "/solis-8kw.html",
+      "destination": "/product/solis-8kw.html",
+      "permanent": true
+    },
+    {
+      "source": "/volnex-51v.html",
+      "destination": "/product/volnex-51v.html",
+      "permanent": true
     }
   ],
   "headers": [
