@@ -9,6 +9,96 @@ window.SUNGO = {
   }
 };
 
+/* ====================================================================
+   Google Analytics 4 — lead tracking
+   >>> PASTE YOUR GA4 MEASUREMENT ID BETWEEN THE QUOTES, e.g. "G-AB12CD34EF" <<<
+   While it is empty (or still a placeholder), GA4 is NOT loaded and NOTHING is sent.
+   Events sent: whatsapp_click, phone_click, quote_form_submit (+ GA4's own page_view).
+   No message text, form fields, names or visitor phone numbers are ever sent.
+   ==================================================================== */
+const GA4_MEASUREMENT_ID = "G-3S1C8J0SBP";
+
+(() => {
+  const id = GA4_MEASUREMENT_ID.trim().toUpperCase();
+  const enabled = /^G-[A-Z0-9]{6,14}$/.test(id) && !/^G-X+$/.test(id);
+  SUNGO.track = (name, params) => { if (enabled && typeof window.gtag === "function") window.gtag("event", name, params); };
+  if (!enabled || window.__sungoGA) return;          // one installation only
+  window.__sungoGA = true;
+  window.dataLayer = window.dataLayer || [];
+  window.gtag = function () { window.dataLayer.push(arguments); };
+  window.gtag("js", new Date());
+  const cfg = { allow_google_signals: false, allow_ad_personalization_signals: false };
+  if (/[?&]ga_debug=1\b/.test(location.search)) cfg.debug_mode = true;   // add ?ga_debug=1 to a URL to see it in DebugView
+  window.gtag("config", id, cfg);                    // sends the single page_view for this page
+  const s = document.createElement("script");
+  s.async = true;
+  s.src = "https://www.googletagmanager.com/gtag/js?id=" + encodeURIComponent(id);
+  document.head.appendChild(s);
+})();
+
+// WhatsApp and phone clicks (every page, including product cards added later by script)
+(() => {
+  const clip = (t) => String(t || "").replace(/\s+/g, " ").trim().slice(0, 100);
+  let pageProduct = null;                            // product pages: read name and brand from the page's Product data
+  const productOfPage = () => {
+    if (pageProduct !== null) return pageProduct;
+    pageProduct = false;
+    document.querySelectorAll('script[type="application/ld+json"]').forEach((el) => {
+      try {
+        const j = JSON.parse(el.textContent);
+        (j["@graph"] || [j]).forEach((x) => {
+          if (x && x["@type"] === "Product" && !pageProduct) pageProduct = { name: x.name, brand: x.brand && (x.brand.name || x.brand) };
+        });
+      } catch (_) {}
+    });
+    return pageProduct;
+  };
+  const source = (a) => {
+    const own = a.closest("[data-lead-source]");
+    if (own) return own.dataset.leadSource;
+    if (a.classList.contains("wa-float")) return "floating_button";
+    if (a.closest(".product-card")) return "product_card";
+    if (a.closest(".pd-actions")) return "product_page";
+    if (a.closest("header, .site-header")) return "header";
+    if (a.closest("nav")) return "menu";
+    if (a.closest("footer")) return "footer";
+    return "page_content";
+  };
+  const onClick = (e) => {
+    if (e.type === "auxclick" && e.button !== 1) return;
+    const a = e.target.closest && e.target.closest("a[href]");
+    if (!a) return;
+    let u;
+    try { u = new URL(a.href, location.href); } catch (_) { return; }
+    const wa = /(^|\.)wa\.me$/i.test(u.hostname) || /(^|\.)whatsapp\.com$/i.test(u.hostname);
+    const tel = u.protocol === "tel:";
+    if (!wa && !tel) return;
+    const p = {
+      page_location: location.href.split("#")[0],
+      page_title: document.title,
+      link_url: wa ? u.origin + u.pathname : "tel:" + u.pathname,   // no pre-filled message text
+      link_text: clip(a.getAttribute("aria-label") || a.textContent)
+    };
+    if (wa) {
+      p.lead_source = source(a);
+      const card = a.closest(".product-card");
+      if (card) {
+        const n = card.querySelector("h2 a, h3 a, h4 a");
+        const b = card.querySelector(".product-brand a");
+        if (n) p.product_name = clip(n.textContent);
+        if (b) p.brand_name = clip(b.textContent);
+        else if (card.dataset.brandName) p.brand_name = clip(card.dataset.brandName);
+      } else if (productOfPage()) {
+        if (pageProduct.name) p.product_name = clip(pageProduct.name);
+        if (pageProduct.brand) p.brand_name = clip(pageProduct.brand);
+      }
+    }
+    SUNGO.track(wa ? "whatsapp_click" : "phone_click", p);
+  };
+  document.addEventListener("click", onClick, true);
+  document.addEventListener("auxclick", onClick, true);
+})();
+
 // Web fonts load without blocking the page (no inline event handlers, so a strict CSP works)
 document.querySelectorAll("link[data-async-css]").forEach((l) => { l.media = "all"; });
 

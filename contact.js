@@ -47,6 +47,16 @@ document.addEventListener("DOMContentLoaded", () => {
     const msg = clean(field("message").value).slice(0, 500);
     if (msg) lines.push("Message: " + msg);
 
+    // GA4: the form passed its checks and WhatsApp was opened. Only the two option choices are sent, never what the visitor typed.
+    if (SUNGO.track) SUNGO.track("quote_form_submit", {
+      page_location: location.href.split("#")[0],
+      page_title: document.title,
+      form_name: "quote_form",
+      lead_source: "contact_form",
+      solar_for: type ? type.value : "Home",
+      need: field("need").value
+    });
+
     window.open(SUNGO.waLink(lines.join("\n")), "_blank", "noopener");
   });
 });

@@ -48,7 +48,7 @@ function productCard(p, brand) {
   }
 
   return `
-    <article class="product-card">
+    <article class="product-card" data-brand-name="${brandName}">
       <div class="product-media">
         ${p.stock === "ready" ? '<span class="badge">Ready Stock</span>' : (p.stock === "soon" ? '<span class="badge badge-soon">Coming Soon</span>' : "")}
         ${brand && brand.officialDealer ? '<span class="badge badge-official">Official Dealer</span>' : ""}
