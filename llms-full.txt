@@ -112,7 +112,7 @@ Prices are in Pakistani rupees (PKR) and change often. Prices listed below are S
 
 ### Photon (official dealer)
 - [Photon Aero 5kW Hybrid Inverter (IP54)](https://sungosolar.pk/product/photon-aero-5kw.html) — Rs 115,000. Available to order. Power: 5kW, PV input: 9000W, Protection: IP54, Warranty: 3 yr replacement.
-- [Photon Aero 6kW Hybrid Inverter (IP54)](https://sungosolar.pk/product/photon-aero-6-5kw.html) — Rs 128,000. Available to order. Power: 6kW, PV input: 9000W, Protection: IP54, Warranty: 3 yr replacement.
+- [Photon Aero 6kW Hybrid Inverter (IP54)](https://sungosolar.pk/product/photon-aero-6-5kw.html) — Rs 135,000. Available to order. Power: 6kW, PV input: 9000W, Protection: IP54, Warranty: 3 yr replacement.
 - [Photon Aero 8kW Hybrid Inverter (IP54)](https://sungosolar.pk/product/photon-aero-8kw.html) — Rs 225,000. Available to order. Power: 8kW, PV input: 15000W, Protection: IP54, Warranty: 3 yr replacement.
 - [Photon Aero 10kW Hybrid Inverter (IP54)](https://sungosolar.pk/product/photon-aero-10kw.html) — Rs 260,000. Available to order. Power: 10kW, PV input: 15000W, Protection: IP54, Warranty: 3 yr replacement.
 - [Photon Aero 12kW Hybrid Inverter (IP54)](https://sungosolar.pk/product/photon-aero-12kw.html) — Rs 270,000. Available to order. Power: 12kW, PV input: 15000W, Protection: IP54, Warranty: 3 yr replacement.
