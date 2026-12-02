@@ -1,4 +1,4 @@
-/* Home page: products orbiting the sun. Loaded after home.css and daylight.css */
+/* Products orbiting the sun: home page (after home.css and daylight.css) and the Knox, itel Energy and Photon brand pages */
 .orbit { position: relative; aspect-ratio: 1 / .95; touch-action: pan-y; user-select: none; -webkit-user-select: none; cursor: grab; outline: none; }
 .orbit.is-dragging { cursor: grabbing; }
 .orbit:focus-visible { outline: 3px solid var(--accent); outline-offset: 6px; border-radius: 24px; }
@@ -37,3 +37,12 @@
 }
 /* only the product at the front is tappable (avoids overlapping tap targets); others come forward by turning */
 .orbit.js .orbit-item:not(.is-front) a { pointer-events: none; }
+
+/* Brand pages (Knox, itel Energy, Photon): the brand's own products orbit the sun beside the page heading */
+.page-hero.has-orbit::after { display: none; }
+.brand-hero { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr); gap: clamp(1.5rem, 4vw, 3rem); align-items: center; }
+.brand-orbit { width: 100%; max-width: 440px; justify-self: end; margin-bottom: 1.9rem; }
+@media (max-width: 900px) {
+  .brand-hero { grid-template-columns: 1fr; gap: .5rem; }
+  .brand-orbit { justify-self: center; max-width: 400px; margin: 1.5rem auto 2rem; }
+}

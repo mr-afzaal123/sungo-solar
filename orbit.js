@@ -1,4 +1,4 @@
-// Home page: products orbit around the sun. Pauses on hover/touch, drag or swipe to turn by hand.
+// Products orbit around the sun (home page and the Knox, itel Energy and Photon brand pages). Pauses on hover/touch, drag or swipe to turn by hand.
 (() => {
   const box = document.querySelector(".orbit");
   if (!box) return;
@@ -20,7 +20,7 @@
   const fmt = n => "Rs " + n.toLocaleString("en-PK");
 
   const place = () => {
-    const cx = W / 2, cy = H * 0.57, rx = W * 0.4, ry = H * 0.17, size = W * (N > 8 ? 0.205 : 0.23);
+    const cx = W / 2, cy = H * 0.57, rx = W * 0.4, ry = H * 0.17, size = W * (N > 8 ? 0.205 : N > 6 ? 0.23 : 0.27);
     let best = -2, bi = 0;
     items.forEach((el, i) => {
       const t = angle + i * STEP;

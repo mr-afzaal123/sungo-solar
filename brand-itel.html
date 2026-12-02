@@ -21,6 +21,7 @@
   <link rel="preload" href="/fonts/work-sans.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/fonts/outfit.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="orbit.css">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -302,15 +303,32 @@
 
   <main id="main">
 
-    <section class="page-hero">
-      <div class="wrap">
-        <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a> <span aria-hidden="true">/</span> <a href="brands.html">Brands</a> <span aria-hidden="true">/</span> <span aria-current="page">itel Energy</span></nav>
-        <span class="badge">Official Dealer</span>
-        <h1>itel Energy Official Dealer in Gujranwala</h1>
-        <p class="page-lead">SunGo Solar is an official dealer of itel Energy in Gujranwala. We sell itel Energy hybrid inverters (1.6kW to 12kW, including the Sparta 6.6kW IP66 outdoor model) and itel Energy lithium batteries (12V to 51V, 1.28kWh to 16kWh). Items marked Ready stock are at our shop now, others can be ordered, and our team can install them for you.</p>
-        <div class="hero-actions">
-          <a class="btn btn-sun" href="https://wa.me/923006474333" data-wa="Hi SunGo Solar, I want to know about itel Energy products and prices."><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.04 2a9.9 9.9 0 00-8.5 15l-1.4 5 5.1-1.3A9.9 9.9 0 1012.04 2zm0 18.1a8.2 8.2 0 01-4.2-1.15l-.3-.18-3 .8.8-2.95-.2-.3a8.2 8.2 0 1117.1-4.3 8.2 8.2 0 01-10.2 8.08zm4.5-6.1c-.25-.12-1.46-.72-1.69-.8-.23-.08-.39-.12-.55.12-.17.25-.64.8-.78.97-.14.16-.29.18-.53.06a6.7 6.7 0 01-3.33-2.9c-.25-.43.25-.4.72-1.34a.45.45 0 000-.43c-.06-.12-.55-1.33-.76-1.82-.2-.48-.4-.41-.55-.42h-.47a.9.9 0 00-.66.31 2.77 2.77 0 00-.86 2.06 4.8 4.8 0 001 2.55 11 11 0 004.22 3.73c1.57.68 2.19.74 2.97.62.48-.07 1.46-.6 1.67-1.17.2-.58.2-1.07.14-1.17-.06-.1-.22-.16-.47-.28z"/></svg> Ask About itel Energy</a>
-          <a class="btn btn-outline" href="tel:+923006474333">Call 0300-6474333</a>
+    <section class="page-hero has-orbit">
+      <div class="wrap brand-hero">
+        <div class="brand-hero-text">
+          <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a> <span aria-hidden="true">/</span> <a href="brands.html">Brands</a> <span aria-hidden="true">/</span> <span aria-current="page">itel Energy</span></nav>
+          <span class="badge">Official Dealer</span>
+          <h1>itel Energy Official Dealer in Gujranwala</h1>
+          <p class="page-lead">SunGo Solar is an official dealer of itel Energy in Gujranwala. We sell itel Energy hybrid inverters (1.6kW to 12kW, including the Sparta 6.6kW IP66 outdoor model) and itel Energy lithium batteries (12V to 51V, 1.28kWh to 16kWh). Items marked Ready stock are at our shop now, others can be ordered, and our team can install them for you.</p>
+          <div class="hero-actions">
+            <a class="btn btn-sun" href="https://wa.me/923006474333" data-wa="Hi SunGo Solar, I want to know about itel Energy products and prices."><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.04 2a9.9 9.9 0 00-8.5 15l-1.4 5 5.1-1.3A9.9 9.9 0 1012.04 2zm0 18.1a8.2 8.2 0 01-4.2-1.15l-.3-.18-3 .8.8-2.95-.2-.3a8.2 8.2 0 1117.1-4.3 8.2 8.2 0 01-10.2 8.08zm4.5-6.1c-.25-.12-1.46-.72-1.69-.8-.23-.08-.39-.12-.55.12-.17.25-.64.8-.78.97-.14.16-.29.18-.53.06a6.7 6.7 0 01-3.33-2.9c-.25-.43.25-.4.72-1.34a.45.45 0 000-.43c-.06-.12-.55-1.33-.76-1.82-.2-.48-.4-.41-.55-.42h-.47a.9.9 0 00-.66.31 2.77 2.77 0 00-.86 2.06 4.8 4.8 0 001 2.55 11 11 0 004.22 3.73c1.57.68 2.19.74 2.97.62.48-.07 1.46-.6 1.67-1.17.2-.58.2-1.07.14-1.17-.06-.1-.22-.16-.47-.28z"/></svg> Ask About itel Energy</a>
+            <a class="btn btn-outline" href="tel:+923006474333">Call 0300-6474333</a>
+          </div>
+        </div>
+        <div class="orbit brand-orbit" role="region" aria-roledescription="carousel" aria-label="itel Energy products we sell. Use the arrow keys to turn." tabindex="0">
+          <button type="button" class="orbit-stop" aria-pressed="false">Stop rotation</button>
+          <div class="orbit-ring" aria-hidden="true"></div>
+          <div class="orbit-sun" aria-hidden="true"></div>
+          <ul class="orbit-items">
+            <li class="orbit-item" data-name="6kW Pro IP54 Hybrid Inverter" data-brand="itel Energy" data-official="1" data-price="" data-href="/product/itel-6kw-pro-ip54.html"><a href="/product/itel-6kw-pro-ip54.html" draggable="false"><img src="hero/orbit-itel-6kw-pro-ip54.webp" alt="itel Energy 6kW Pro IP54 Hybrid Inverter" width="360" height="360" decoding="async" fetchpriority="high"></a></li>
+            <li class="orbit-item" data-name="12V 100Ah Lithium Battery (1.28kWh)" data-brand="itel Energy" data-official="1" data-price="" data-href="/product/itel-12v-100ah.html"><a href="/product/itel-12v-100ah.html" draggable="false"><img src="hero/orbit-itel-12v-100ah.webp" alt="itel Energy 12V 100Ah Lithium Battery (1.28kWh)" width="360" height="360" decoding="async"></a></li>
+            <li class="orbit-item" data-name="Sparta 6.6kW IP66 Hybrid Inverter" data-brand="itel Energy" data-official="1" data-price="" data-href="/product/itel-sparta-6-6kw.html"><a href="/product/itel-sparta-6-6kw.html" draggable="false"><img src="hero/orbit-itel-sparta-6-6kw.webp" alt="itel Energy Sparta 6.6kW IP66 Hybrid Inverter" width="360" height="360" decoding="async"></a></li>
+            <li class="orbit-item" data-name="5.12kWh Lithium Battery (51.2V 100Ah)" data-brand="itel Energy" data-official="1" data-price="" data-href="/product/itel-5-12kwh-51v.html"><a href="/product/itel-5-12kwh-51v.html" draggable="false"><img src="hero/orbit-itel-5-12kwh-51v.webp" alt="itel Energy 5.12kWh Lithium Battery (51.2V 100Ah)" width="360" height="360" decoding="async"></a></li>
+            <li class="orbit-item" data-name="8kW IP54 Hybrid Inverter (Single Phase)" data-brand="itel Energy" data-official="1" data-price="" data-href="/product/itel-8kw-ip54.html"><a href="/product/itel-8kw-ip54.html" draggable="false"><img src="hero/orbit-itel-8kw-ip54.webp" alt="itel Energy 8kW IP54 Hybrid Inverter (Single Phase)" width="360" height="360" decoding="async"></a></li>
+            <li class="orbit-item" data-name="10.24kWh Lithium Battery (51.2V 200Ah)" data-brand="itel Energy" data-official="1" data-price="" data-href="/product/itel-10-24kwh.html"><a href="/product/itel-10-24kwh.html" draggable="false"><img src="hero/orbit-itel-10-24kwh.webp" alt="itel Energy 10.24kWh Lithium Battery (51.2V 200Ah)" width="360" height="360" decoding="async"></a></li>
+          </ul>
+          <p class="orbit-hint" aria-hidden="true"><span class="h-mouse">Drag to turn</span><span class="h-touch">Swipe to turn</span></p>
+          <a class="orbit-label" href="/product/itel-6kw-pro-ip54.html"><span class="ol-tag">Official Dealer</span><span class="ol-brand">itel Energy</span><span class="ol-name">6kW Pro IP54 Hybrid Inverter</span><span class="ol-price">Ask Today’s Price</span></a>
         </div>
       </div>
     </section>
@@ -683,5 +701,6 @@
 
 
   <script src="main.js" defer></script>
+  <script src="orbit.js" defer></script>
 </body>
 </html>
