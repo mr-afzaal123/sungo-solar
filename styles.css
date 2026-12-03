@@ -647,3 +647,31 @@ a, button, .btn, summary, label { touch-action: manipulation; }
 .product-card .product-actions, .product-card .product-brand a { position: relative; z-index: 2; }
 @media (max-width: 860px) { .pd-grid, .pd-detail { grid-template-columns: 1fr; } .pd-media { max-width: 460px; width: 100%; margin-inline: auto; } }
 @media (max-width: 560px) { .pd-actions .btn { flex: 1 1 100%; } }
+
+/* WhatsApp buttons: one clean green style everywhere (any button that opens WhatsApp) */
+:root { --wa-top: #128041; --wa-bottom: #0C6E35; --wa-hover-top: #0E7A3B; --wa-hover-bottom: #095C2C; }
+a.btn[href*="wa.me"], .btn-wa {
+  background: linear-gradient(180deg, var(--wa-top) 0%, var(--wa-bottom) 100%);
+  color: #fff; border: 0; border-radius: 999px; font-weight: 700; letter-spacing: .01em;
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.22), 0 6px 16px -6px rgba(12,110,53,.55);
+  transition: transform .15s var(--ease, ease), box-shadow .15s, background-color .15s;
+}
+a.btn[href*="wa.me"]:hover, .btn-wa:hover {
+  background: linear-gradient(180deg, var(--wa-hover-top) 0%, var(--wa-hover-bottom) 100%);
+  color: #fff; transform: translateY(-1px);
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.22), 0 10px 22px -8px rgba(12,110,53,.6);
+}
+a.btn[href*="wa.me"]:active, .btn-wa:active { transform: translateY(0); box-shadow: inset 0 1px 0 rgba(255,255,255,.18), 0 3px 8px -4px rgba(12,110,53,.5); }
+a.btn[href*="wa.me"]:focus-visible, .btn-wa:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+a.btn[href*="wa.me"] svg, .btn-wa svg {
+  flex: none; width: 1.75em; height: 1.75em; padding: .3em; margin-left: -.35em;
+  border-radius: 50%; background: rgba(255,255,255,.16); fill: currentColor;
+}
+.wa-float { background: linear-gradient(180deg, var(--wa-top) 0%, var(--wa-bottom) 100%); box-shadow: inset 0 1px 0 rgba(255,255,255,.22), 0 10px 26px -6px rgba(12,110,53,.55); }
+.wa-float:hover { background: linear-gradient(180deg, var(--wa-hover-top) 0%, var(--wa-hover-bottom) 100%); }
+/* Home "Get a Price" tile opens WhatsApp, so it is green too */
+a.tile-price[href*="wa.me"] { background: radial-gradient(80% 90% at 85% 15%, #1A9A50 0, rgba(26,154,80,0) 60%), linear-gradient(160deg, var(--wa-top), var(--wa-bottom)); color: #fff; }
+a.tile-price[href*="wa.me"] h3, a.tile-price[href*="wa.me"] span { color: #fff; }
+a.tile-price[href*="wa.me"] p { color: rgba(255,255,255,.92); }
+a.tile-price[href*="wa.me"]:hover { background: linear-gradient(160deg, var(--wa-hover-top), var(--wa-hover-bottom)); color: #fff; }
+@media (prefers-reduced-motion: reduce) { a.btn[href*="wa.me"], .btn-wa, a.btn[href*="wa.me"]:hover, .btn-wa:hover { transform: none; } }
