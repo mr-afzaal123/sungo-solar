@@ -654,7 +654,7 @@ a.btn[href*="wa.me"], .btn-wa {
   background: var(--wa-green); color: #fff; border: 0; border-radius: 14px; font-weight: 600;
   box-shadow: none; transition: transform .2s ease, box-shadow .2s ease, background-color .2s ease;
 }
-a.btn[href*="wa.me"]:hover, .btn-wa:hover { background: var(--wa-teal); color: #fff; transform: translateY(-2px); box-shadow: 0 8px 20px rgba(0,0,0,.14); }
+a.btn[href*="wa.me"]:hover, .btn-wa:hover { background: var(--wa-green); color: #fff; transform: translateY(-2px); box-shadow: 0 8px 20px rgba(0,0,0,.18); }
 a.btn[href*="wa.me"]:active, .btn-wa:active { transform: scale(.97); }
 a.btn[href*="wa.me"]:focus-visible, .btn-wa:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
 a.btn[href*="wa.me"] svg, .btn-wa svg { flex: none; width: 1.15em; height: 1.15em; fill: currentColor; }
@@ -678,5 +678,5 @@ a.btn[href*="wa.me"] svg, .btn-wa svg { flex: none; width: 1.15em; height: 1.15e
 a.tile-price[href*="wa.me"] { background: var(--wa-green); color: #fff; }
 a.tile-price[href*="wa.me"] h3, a.tile-price[href*="wa.me"] span { color: #fff; }
 a.tile-price[href*="wa.me"] p { color: #fff; }
-a.tile-price[href*="wa.me"]:hover { background: var(--wa-teal); color: #fff; }
+a.tile-price[href*="wa.me"]:hover { background: var(--wa-green); color: #fff; }
 @media (prefers-reduced-motion: reduce) { a.btn[href*="wa.me"], .btn-wa, .wa-float { transition: none; } a.btn[href*="wa.me"]:hover, .btn-wa:hover, .wa-float:hover { transform: none; } }
