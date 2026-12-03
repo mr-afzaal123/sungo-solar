@@ -648,30 +648,35 @@ a, button, .btn, summary, label { touch-action: manipulation; }
 @media (max-width: 860px) { .pd-grid, .pd-detail { grid-template-columns: 1fr; } .pd-media { max-width: 460px; width: 100%; margin-inline: auto; } }
 @media (max-width: 560px) { .pd-actions .btn { flex: 1 1 100%; } }
 
-/* WhatsApp buttons: one clean green style everywhere (any button that opens WhatsApp) */
-:root { --wa-top: #128041; --wa-bottom: #0C6E35; --wa-hover-top: #0E7A3B; --wa-hover-bottom: #095C2C; }
+/* WhatsApp buttons: same style as MattBed Canada (bright WhatsApp green, teal on hover) */
+:root { --wa-green: #25D366; --wa-teal: #128C7E; }
 a.btn[href*="wa.me"], .btn-wa {
-  background: linear-gradient(180deg, var(--wa-top) 0%, var(--wa-bottom) 100%);
-  color: #fff; border: 0; border-radius: 999px; font-weight: 700; letter-spacing: .01em;
-  box-shadow: inset 0 1px 0 rgba(255,255,255,.22), 0 6px 16px -6px rgba(12,110,53,.55);
-  transition: transform .15s var(--ease, ease), box-shadow .15s, background-color .15s;
+  background: var(--wa-green); color: #fff; border: 0; border-radius: 14px; font-weight: 600;
+  box-shadow: none; transition: transform .2s ease, box-shadow .2s ease, background-color .2s ease;
 }
-a.btn[href*="wa.me"]:hover, .btn-wa:hover {
-  background: linear-gradient(180deg, var(--wa-hover-top) 0%, var(--wa-hover-bottom) 100%);
-  color: #fff; transform: translateY(-1px);
-  box-shadow: inset 0 1px 0 rgba(255,255,255,.22), 0 10px 22px -8px rgba(12,110,53,.6);
-}
-a.btn[href*="wa.me"]:active, .btn-wa:active { transform: translateY(0); box-shadow: inset 0 1px 0 rgba(255,255,255,.18), 0 3px 8px -4px rgba(12,110,53,.5); }
+a.btn[href*="wa.me"]:hover, .btn-wa:hover { background: var(--wa-teal); color: #fff; transform: translateY(-2px); box-shadow: 0 8px 20px rgba(0,0,0,.14); }
+a.btn[href*="wa.me"]:active, .btn-wa:active { transform: scale(.97); }
 a.btn[href*="wa.me"]:focus-visible, .btn-wa:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
-a.btn[href*="wa.me"] svg, .btn-wa svg {
-  flex: none; width: 1.75em; height: 1.75em; padding: .3em; margin-left: -.35em;
-  border-radius: 50%; background: rgba(255,255,255,.16); fill: currentColor;
+a.btn[href*="wa.me"] svg, .btn-wa svg { flex: none; width: 1.15em; height: 1.15em; fill: currentColor; }
+
+/* Floating WhatsApp button: round, icon only */
+.wa-float {
+  width: 58px; height: 58px; padding: 0; gap: 0; justify-content: center; border-radius: 50%;
+  background: var(--wa-green); color: #fff; box-shadow: 0 4px 16px rgba(0,0,0,.25);
+  right: calc(22px + env(safe-area-inset-right, 0px)); bottom: calc(22px + env(safe-area-inset-bottom, 0px));
+  transition: transform .2s ease, box-shadow .2s ease, opacity .2s;
 }
-.wa-float { background: linear-gradient(180deg, var(--wa-top) 0%, var(--wa-bottom) 100%); box-shadow: inset 0 1px 0 rgba(255,255,255,.22), 0 10px 26px -6px rgba(12,110,53,.55); }
-.wa-float:hover { background: linear-gradient(180deg, var(--wa-hover-top) 0%, var(--wa-hover-bottom) 100%); }
-/* Home "Get a Price" tile opens WhatsApp, so it is green too */
-a.tile-price[href*="wa.me"] { background: radial-gradient(80% 90% at 85% 15%, #1A9A50 0, rgba(26,154,80,0) 60%), linear-gradient(160deg, var(--wa-top), var(--wa-bottom)); color: #fff; }
+.wa-float:hover { background: var(--wa-green); color: #fff; transform: scale(1.08); box-shadow: 0 6px 20px rgba(0,0,0,.3); }
+.wa-float span { display: none; }
+.wa-float svg { width: 30px; height: 30px; padding: 0; background: none; border-radius: 0; }
+@media (max-width: 640px) {
+  .wa-float { width: 52px; height: 52px; padding: 0; right: calc(16px + env(safe-area-inset-right, 0px)); bottom: calc(16px + env(safe-area-inset-bottom, 0px)); }
+  .wa-float svg { width: 26px; height: 26px; padding: 0; }
+}
+
+/* Home "Get a Price" tile opens WhatsApp, so it uses the same green */
+a.tile-price[href*="wa.me"] { background: var(--wa-green); color: #fff; }
 a.tile-price[href*="wa.me"] h3, a.tile-price[href*="wa.me"] span { color: #fff; }
-a.tile-price[href*="wa.me"] p { color: rgba(255,255,255,.92); }
-a.tile-price[href*="wa.me"]:hover { background: linear-gradient(160deg, var(--wa-hover-top), var(--wa-hover-bottom)); color: #fff; }
-@media (prefers-reduced-motion: reduce) { a.btn[href*="wa.me"], .btn-wa, a.btn[href*="wa.me"]:hover, .btn-wa:hover { transform: none; } }
+a.tile-price[href*="wa.me"] p { color: #fff; }
+a.tile-price[href*="wa.me"]:hover { background: var(--wa-teal); color: #fff; }
+@media (prefers-reduced-motion: reduce) { a.btn[href*="wa.me"], .btn-wa, .wa-float { transition: none; } a.btn[href*="wa.me"]:hover, .btn-wa:hover, .wa-float:hover { transform: none; } }
