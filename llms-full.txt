@@ -1,6 +1,6 @@
 # SunGo Solar
 
-> SunGo Solar is a solar energy company in Gujranwala, Punjab, Pakistan. It is an official dealer of Knox, itel Energy and Photon, sells solar panels, inverters and lithium batteries, and installs solar systems for homes, shops, factories and tube-wells across Punjab. Founded in 2022; more than 500 solar systems installed.
+> SunGo Solar is a solar energy company in Gujranwala, Punjab, Pakistan. It is an official dealer of Knox, itel Energy and Photon, sells solar panels, inverters and lithium batteries, and installs solar systems for homes, shops, factories and tube-wells in Gujranwala and nearby cities. Founded in 2022; more than 500 solar systems installed.
 
 Last updated: 24 November 2026. A full product and price list for AI tools is at https://sungosolar.pk/llms-full.txt
 
@@ -8,9 +8,9 @@ Last updated: 24 November 2026. A full product and price list for AI tools is at
 
 - Name: SunGo Solar
 - Type: Solar dealer and installer
-- Address: Gondala Wala Road, near Al-Miraj Fans, Block B, Model Town, Gujranwala 52400, Punjab, Pakistan
+- Address: 426/B Gondala Wala Road, near Al-Miraj Fans, Block B, Model Town, Gujranwala 52400, Punjab, Pakistan
 - Phone / WhatsApp: +92 300 6474333, +92 302 6261319, +92 315 8140422
-- Opening hours: Saturday to Thursday, 10:00 am to 10:00 pm. Closed on Friday.
+- Opening hours: Saturday to Thursday, 10:00 am to 8:00 pm in winter (1 November to end of February) and 10:00 am to 10:00 pm from March to October. Closed on Friday.
 - Google Maps: https://maps.app.goo.gl/6Q9E9SHRno4ZBsvp6
 - Founded: 2022
 - Installations: more than 500 solar systems
@@ -274,7 +274,7 @@ No. SunGo Solar has one shop only, in Model Town, Gujranwala. We do not have bra
 Solar prices change often, so we share the latest price on WhatsApp or phone. Message us at 0300-6474333, 0302-6261319 or 0315-8140422 with what you need, or send a photo of your electricity bill, and we will reply with a price and the right system size.
 
 ### Where is your shop and when are you open?
-Our shop is on Gondala Wala Road, near Al-Miraj Fans, Block B, Model Town, Gujranwala. We are open Saturday to Thursday from 10 am to 10 pm. We are closed on Friday.
+Our shop is on 426/B Gondala Wala Road, near Al-Miraj Fans, Block B, Model Town, Gujranwala. We are open Saturday to Thursday from 10 am to 8 pm in winter (November to February) and from 10 am to 10 pm from March to October. We are closed on Friday.
 
 ### Do you install solar in my city?
 Our shop is in Gujranwala, and our team travels to install solar in Wazirabad, Sialkot, Daska, Gujrat and Lahore. Send us your location on WhatsApp and we will confirm.
@@ -289,7 +289,7 @@ We test the whole system before we leave. After that, you can call us any time f
 WhatsApp is the fastest way. Message us at 0300-6474333, 0302-6261319 or 0315-8140422. You can also call us on the same numbers during shop hours.
 
 ### When is your shop open?
-Our shop is open Saturday to Thursday from 10 am to 10 pm. We are closed on Friday.
+Our shop is open Saturday to Thursday from 10 am to 8 pm in winter (November to February) and from 10 am to 10 pm from March to October. We are closed on Friday.
 
 ### What should I send to get a quote?
 Send a photo of your electricity bill, the appliances you want to run (for example fans, fridge, AC) and your city. We will reply with the right system size and today's price.
@@ -307,7 +307,7 @@ The battery voltage must match your inverter. Small inverters usually use 24V ba
 Yes, for most homes. Lithium batteries last much longer, charge faster and need no water or maintenance. Tubular batteries cost less at the start but wear out sooner.
 
 ### Do you install lithium batteries?
-Yes. Our technical team installs and sets up batteries with your inverter in Gujranwala and across Punjab. Our shop is only in Gujranwala, and the team travels to you.
+Yes. Our technical team installs and sets up batteries with your inverter in Gujranwala and nearby cities. Our shop is only in Gujranwala, and the team travels to you.
 
 ### Which inverter brands do you sell?
 We are an official dealer of Knox, itel Energy and Photon inverters. We also supply GoodWe, MaxPower, NS, Sofar and Solis. Items marked Ready stock are at our Gujranwala shop now; others can be ordered for you.
@@ -322,7 +322,7 @@ A hybrid inverter works with batteries, so you keep power during load-shedding. 
 It shows how well the inverter is protected from dust and water. IP21 inverters must stay indoors. IP54 and higher can handle more dust, and IP65 or IP66 inverters can be installed outdoors.
 
 ### Do you install inverters?
-Yes. Our technical team installs and sets up the inverter with your panels and batteries in Gujranwala and across Punjab. Our shop is only in Gujranwala, and the team travels to you.
+Yes. Our technical team installs and sets up the inverter with your panels and batteries in Gujranwala and nearby cities. Our shop is only in Gujranwala, and the team travels to you.
 
 ### Which solar panel brands do you sell?
 We sell solar panels from Aiko, Astronergy, Canadian Solar, JA Solar, Jesko, Jinko, LONGi and Risen. All panels on this page are available at our shop in Model Town, Gujranwala.
@@ -334,7 +334,7 @@ Higher-wattage panels (like 620W to 740W) make more power per panel, so you need
 HJT panels use a newer cell technology that works well in heat. Bifacial panels can also collect light from the back side, which gives extra power when they are mounted with space underneath.
 
 ### Do you install the panels as well?
-Yes. Our technical team installs panels together with the inverter and battery in Gujranwala and across Punjab. Our shop is only in Gujranwala, and the team travels to you.
+Yes. Our technical team installs panels together with the inverter and battery in Gujranwala and nearby cities. Our shop is only in Gujranwala, and the team travels to you.
 
 ### Where is the serial number on a solar panel?
 On the label (nameplate) on the back of the panel. Many panels also show it on the front top, under the glass, or on the side of the frame. Some newer panels have a QR code next to it.

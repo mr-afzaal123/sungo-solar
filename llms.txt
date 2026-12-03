@@ -1,6 +1,6 @@
 # SunGo Solar
 
-> SunGo Solar is a solar energy company in Gujranwala, Punjab, Pakistan. It is an official dealer of Knox, itel Energy and Photon, sells solar panels, inverters and lithium batteries, and installs solar systems for homes, shops, factories and tube-wells across Punjab. Founded in 2022; more than 500 solar systems installed.
+> SunGo Solar is a solar energy company in Gujranwala, Punjab, Pakistan. It is an official dealer of Knox, itel Energy and Photon, sells solar panels, inverters and lithium batteries, and installs solar systems for homes, shops, factories and tube-wells in Gujranwala and nearby cities. Founded in 2022; more than 500 solar systems installed.
 
 Last updated: 24 November 2026. A full product and price list for AI tools is at https://sungosolar.pk/llms-full.txt
 
@@ -8,9 +8,9 @@ Last updated: 24 November 2026. A full product and price list for AI tools is at
 
 - Name: SunGo Solar
 - Type: Solar dealer and installer
-- Address: Gondala Wala Road, near Al-Miraj Fans, Block B, Model Town, Gujranwala 52400, Punjab, Pakistan
+- Address: 426/B Gondala Wala Road, near Al-Miraj Fans, Block B, Model Town, Gujranwala 52400, Punjab, Pakistan
 - Phone / WhatsApp: +92 300 6474333, +92 302 6261319, +92 315 8140422
-- Opening hours: Saturday to Thursday, 10:00 am to 10:00 pm. Closed on Friday.
+- Opening hours: Saturday to Thursday, 10:00 am to 8:00 pm in winter (1 November to end of February) and 10:00 am to 10:00 pm from March to October. Closed on Friday.
 - Google Maps: https://maps.app.goo.gl/6Q9E9SHRno4ZBsvp6
 - Founded: 2022
 - Installations: more than 500 solar systems
