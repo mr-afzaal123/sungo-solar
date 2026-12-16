@@ -588,7 +588,7 @@ a, button, .btn, summary, label { touch-action: manipulation; }
 /* page header: warm gradient + soft sun glow */
 .page-hero { position: relative; overflow: hidden; isolation: isolate; background: radial-gradient(60% 120% at 95% 10%, #FFCCCC 0, rgba(255,204,204,0) 70%), linear-gradient(180deg, #FFF6EE 0%, var(--bg) 100%); border-bottom: 1px solid var(--warm-edge); }
 .page-hero::after { content: ""; position: absolute; z-index: -1; right: max(24px, calc(50% - 600px)); top: 50%; width: clamp(170px, 19vw, 250px); aspect-ratio: 1; border-radius: 50%; transform: translateY(-50%);
-  background: radial-gradient(circle at 50% 45%, #FF7F7E, #FF3E3D 55%, #FF3231); box-shadow: 0 24px 60px -24px rgba(255,50,49,.6), 0 0 0 16px rgba(255,62,61,.10), 0 0 0 36px rgba(255,62,61,.06); pointer-events: none; }
+  background: radial-gradient(circle at 50% 45%, #FFB57E, #FF8A3D 55%, #FF751F); box-shadow: 0 24px 60px -24px rgba(255,117,31,.6), 0 0 0 16px rgba(255,138,61,.10), 0 0 0 36px rgba(255,138,61,.06); pointer-events: none; }
 @media (max-width: 1024px) { .page-hero::after { width: 150px; right: -30px; opacity: .6; } }
 @media (max-width: 760px) { .page-hero::after { width: 120px; right: -50px; top: 18px; transform: none; opacity: .35; } }
 

@@ -22,7 +22,7 @@ body.theme-day .nav-toggle { color: var(--ink); border-color: var(--line); }
 .day-facts b { display: block; font-family: var(--font-display); font-size: 1.7rem; color: var(--ink); line-height: 1.1; }
 .day-facts span { font-size: .88rem; color: var(--muted); }
 .day-stage { position: relative; aspect-ratio: 1 / .95; }
-.day-disc { position: absolute; inset: 6% 4% 2%; border-radius: 50%; background: radial-gradient(circle at 50% 45%, #FF7F7E, #FF3E3D 55%, #FF3231); box-shadow: 0 40px 80px -30px rgba(255,50,49,.6); }
+.day-disc { position: absolute; inset: 6% 4% 2%; border-radius: 50%; background: radial-gradient(circle at 50% 45%, #FFB57E, #FF8A3D 55%, #FF751F); box-shadow: 0 40px 80px -30px rgba(255,117,31,.6); }
 .day-stage img { position: absolute; height: auto; filter: drop-shadow(0 26px 26px rgba(80,0,0,.28)); }
 .ds-panel { width: 22%; left: 6%; bottom: 6%; }
 .ds-inv { width: 50%; left: 18%; bottom: 4%; }
