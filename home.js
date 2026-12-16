@@ -61,7 +61,7 @@ function productCard(p, brand) {
         ${priceHtml}
         <div class="product-actions">
           <a class="btn btn-wa btn-sm" href="${SUNGO.waLink(waMsg)}" target="_blank" rel="noopener">${WA_ICON} ${p.price ? "Order" : "Ask Price"}</a>
-          <a class="btn btn-outline btn-sm" href="tel:+923006474333" aria-label="Call about ${name}">${PHONE_ICON}</a>
+          <a class="btn btn-outline btn-sm" href="tel:+923358140422" aria-label="Call about ${name}">${PHONE_ICON}</a>
         </div>
       </div>
     </article>`;
@@ -95,7 +95,7 @@ async function renderFeatured() {
     grid.innerHTML = list.map((p) => productCard(p, brandById[p.brand])).join("");
   } catch (err) {
     console.error("Could not load products:", err);
-    grid.innerHTML = '<p>Products could not load right now. Please <a href="https://wa.me/923006474333">message us on WhatsApp</a> for the latest stock and prices.</p>';
+    grid.innerHTML = '<p>Products could not load right now. Please <a href="https://wa.me/923358140422">message us on WhatsApp</a> for the latest stock and prices.</p>';
   }
 }
 

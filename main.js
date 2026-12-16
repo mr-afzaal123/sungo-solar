@@ -2,8 +2,8 @@
 
 // WhatsApp numbers in international format, no "+" or spaces
 window.SUNGO = {
-  waPrimary: "923006474333",
-  waSecondary: "923026261319",
+  waPrimary: "923358140422",
+  waSecondary: "923358140422",
   waLink(message, number) {
     return "https://wa.me/" + (number || this.waPrimary) + "?text=" + encodeURIComponent(message);
   }
