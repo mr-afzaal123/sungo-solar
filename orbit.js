@@ -31,7 +31,7 @@
       el.style.width = el.style.height = size + "px";
       el.style.zIndex = s > -0.15 ? 4 + Math.round(d * 10) : 1;
       el.style.opacity = (0.45 + 0.55 * d).toFixed(2);
-      el.style.filter = `drop-shadow(0 ${Math.round(10 + 14 * d)}px ${Math.round(12 + 14 * d)}px rgba(80,30,0,${(0.12 + 0.2 * d).toFixed(2)}))`;
+      el.style.filter = `drop-shadow(0 ${Math.round(10 + 14 * d)}px ${Math.round(12 + 14 * d)}px rgba(80,0,0,${(0.12 + 0.2 * d).toFixed(2)}))`;
       if (s > best) { best = s; bi = i; }
     });
     if (bi !== front) {

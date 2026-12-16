@@ -1,8 +1,9 @@
 /* Self-hosted fonts (no Google connection) + size-matched fallbacks so text does not jump when the font arrives */
-@font-face { font-family: "Outfit"; src: url("/fonts/outfit.woff2") format("woff2"); font-weight: 100 900; font-style: normal; font-display: swap; unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
-@font-face { font-family: "Work Sans"; src: url("/fonts/work-sans.woff2") format("woff2"); font-weight: 100 900; font-style: normal; font-display: swap; unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
-@font-face { font-family: "Outfit Fallback"; src: local("Arial Bold"), local("Arial-BoldMT"), local("Liberation Sans Bold"), local("Roboto Bold"), local("Roboto-Bold"); size-adjust: 96.33%; ascent-override: 103.81%; descent-override: 26.99%; line-gap-override: 0%; }
-@font-face { font-family: "Work Sans Fallback"; src: local("Arial"), local("ArialMT"), local("Liberation Sans"), local("Roboto"), local("Roboto-Regular"); size-adjust: 111.04%; ascent-override: 83.76%; descent-override: 21.88%; line-gap-override: 0%; }
+@font-face { font-family: "Poppins"; src: url("/fonts/poppins-400.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+@font-face { font-family: "Poppins"; src: url("/fonts/poppins-500.woff2") format("woff2"); font-weight: 500; font-style: normal; font-display: swap; unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+@font-face { font-family: "Poppins"; src: url("/fonts/poppins-600.woff2") format("woff2"); font-weight: 600; font-style: normal; font-display: swap; unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+@font-face { font-family: "Poppins"; src: url("/fonts/poppins-700.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+@font-face { font-family: "Poppins Fallback"; src: local("Arial"), local("ArialMT"), local("Liberation Sans"), local("Roboto"), local("Roboto-Regular"); size-adjust: 112.1%; ascent-override: 93.62%; descent-override: 31.21%; line-gap-override: 8.92%; }
 /* =========================================================
    SunGo Solar — Modern store theme
    Clean white surfaces, bold geometric headings, product-first cards.
@@ -16,9 +17,9 @@
   --muted: #566176;
   --line: #E3E8EF;
   --line-2: #D3DAE4;
-  --brand: #FF751F;
-  --brand-dark: #E8620F;
-  --brand-text: #B04A0A; /* orange for small text on white, 5.5:1 */
+  --brand: #FF3231;
+  --brand-dark: #E8100F;
+  --brand-text: #B00B0A; /* orange for small text on white, 5.5:1 */
   --on-brand: #0A0A28;
   --accent: #2D2BAC;
   --accent-soft: #EDEDFB;
@@ -66,15 +67,15 @@ button { font: inherit; }
 .skip-link { position: absolute; left: 1rem; top: -100px; z-index: 100; background: var(--brand); color: var(--on-brand); padding: .7rem 1rem; border-radius: var(--radius-sm); font-weight: 700; }
 .skip-link:focus { top: 1rem; }
 :focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 8px; }
-::selection { background: rgba(255,117,31,.3); }
+::selection { background: rgba(255,50,49,.3); }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { animation: none !important; transition: none !important; } }
 
 /* ---------- Buttons ---------- */
 .btn { display: inline-flex; align-items: center; justify-content: center; gap: .55rem; min-height: 48px; padding: .75rem 1.35rem; border-radius: 12px; border: 1.5px solid transparent; font: 600 1rem/1.2 var(--font-body); text-decoration: none; cursor: pointer; transition: background-color .2s, border-color .2s, color .2s, box-shadow .2s, transform .2s var(--ease); }
 .btn svg { width: 20px; height: 20px; flex: none; }
 .btn:active { transform: translateY(1px); }
-.btn-sun { background: var(--brand); color: var(--on-brand); box-shadow: 0 6px 16px rgba(255,117,31,.28); }
-.btn-sun:hover { background: var(--brand-dark); color: var(--on-brand); box-shadow: 0 8px 22px rgba(255,117,31,.36); }
+.btn-sun { background: var(--brand); color: var(--on-brand); box-shadow: 0 6px 16px rgba(255,50,49,.28); }
+.btn-sun:hover { background: var(--brand-dark); color: var(--on-brand); box-shadow: 0 8px 22px rgba(255,50,49,.36); }
 .btn-outline, .btn-outline-light { background: var(--surface); color: var(--ink); border-color: var(--line-2); }
 .btn-outline:hover, .btn-outline-light:hover { border-color: var(--ink); color: var(--ink); }
 .btn-wa { background: var(--wa); color: #fff; border-color: var(--wa); }
@@ -160,11 +161,11 @@ button { font: inherit; }
 .h3-size { font-size: clamp(1.35rem, 2.4vw, 1.75rem); margin-bottom: 1rem; }
 .see-all { margin-top: 2rem; }
 .eyebrow { display: inline-flex; align-items: center; gap: .5rem; padding: .4rem .8rem; border-radius: 999px; background: var(--surface); border: 1px solid var(--line); color: var(--ink-2); font-size: .85rem; font-weight: 600; margin-bottom: 1.1rem; box-shadow: var(--shadow-sm); }
-.eyebrow .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--brand); box-shadow: 0 0 0 4px rgba(255,117,31,.18); }
+.eyebrow .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--brand); box-shadow: 0 0 0 4px rgba(255,50,49,.18); }
 
 /* ---------- Home hero (banner) ---------- */
 .hero { padding-top: clamp(1rem, 2.5vw, 1.8rem); }
-.hero-banner { position: relative; overflow: hidden; display: grid; grid-template-columns: 1.05fr .95fr; align-items: center; gap: 2rem; padding: clamp(1.8rem, 4.5vw, 3.8rem); border-radius: 28px; background: radial-gradient(120% 120% at 100% 0%, #FFE8D8 0%, rgba(255,232,216,0) 45%), linear-gradient(135deg, #FFFFFF 0%, var(--slate-soft) 100%); border: 1px solid var(--line); box-shadow: var(--shadow); }
+.hero-banner { position: relative; overflow: hidden; display: grid; grid-template-columns: 1.05fr .95fr; align-items: center; gap: 2rem; padding: clamp(1.8rem, 4.5vw, 3.8rem); border-radius: 28px; background: radial-gradient(120% 120% at 100% 0%, #FFD8D8 0%, rgba(255,216,216,0) 45%), linear-gradient(135deg, #FFFFFF 0%, var(--slate-soft) 100%); border: 1px solid var(--line); box-shadow: var(--shadow); }
 .hero h1 { max-width: 16ch; }
 .hero-lead { font-size: 1.1rem; color: var(--muted); max-width: 52ch; }
 .hero-actions { display: flex; flex-wrap: wrap; gap: .75rem; margin: 1.6rem 0 1.2rem; }
@@ -324,7 +325,7 @@ button { font: inherit; }
 }
 
 /* CTA band */
-.cta-band { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1.2rem 2.5rem; padding: clamp(1.5rem, 4vw, 2.6rem); border-radius: var(--radius-lg); background: radial-gradient(80% 140% at 100% 0%, rgba(255,117,31,.16), transparent 60%), var(--navy); color: #C9D2E0; }
+.cta-band { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1.2rem 2.5rem; padding: clamp(1.5rem, 4vw, 2.6rem); border-radius: var(--radius-lg); background: radial-gradient(80% 140% at 100% 0%, rgba(255,50,49,.16), transparent 60%), var(--navy); color: #C9D2E0; }
 .cta-band h2 { color: #fff; margin-bottom: .3em; }
 .cta-band p { margin: 0; max-width: 52ch; color: #C9D2E0; }
 .cta-actions { display: flex; flex-wrap: wrap; gap: .6rem; }
@@ -528,7 +529,7 @@ a, button, .btn, summary, label { touch-action: manipulation; }
   .filters { -webkit-backdrop-filter: none; backdrop-filter: none; background: #FFFFFF; }
   .main-nav { position: fixed; top: var(--nav-top, 66px); left: 0; right: 0; bottom: 0; height: auto; max-height: none; z-index: 60; border-top: 1px solid var(--line); }
   .main-nav.open { animation: nav-in .22s var(--ease) both; }
-  .main-nav .mobile-cta a { background: var(--brand); color: var(--on-brand); font-weight: 700; box-shadow: 0 6px 16px rgba(255,117,31,.28); }
+  .main-nav .mobile-cta a { background: var(--brand); color: var(--on-brand); font-weight: 700; box-shadow: 0 6px 16px rgba(255,50,49,.28); }
   .main-nav .mobile-cta a:hover { background: var(--brand-dark); color: var(--on-brand); }
   html.nav-open { overflow: hidden; }
   body.nav-open .wa-float, body.nav-open .to-top { opacity: 0; pointer-events: none; }
@@ -567,8 +568,8 @@ a, button, .btn, summary, label { touch-action: manipulation; }
 .vf-head { display: flex; justify-content: space-between; align-items: center; gap: .5rem; flex-wrap: wrap; }
 .vf-head h3 { margin: 0; font-size: 1.2rem; }
 .vf-tag { font-size: .72rem; font-weight: 700; color: var(--success); background: var(--success-soft); border-radius: 999px; padding: .2rem .6rem; }
-.vf-ours { border-color: #F6D9C2; }
-.vf-tip { background: #FFF4EA; border-radius: 10px; padding: .55rem .7rem; color: #6A3A12 !important; }
+.vf-ours { border-color: #F6C2C2; }
+.vf-tip { background: #FFF4EA; border-radius: 10px; padding: .55rem .7rem; color: #6A1212 !important; }
 .vf-grid-sm { grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); }
 .vf-grid-sm .vf-card { padding: 1rem; }
 .vf-note { margin: 1.4rem 0 0; font-size: .9rem; color: var(--muted); max-width: 760px; }
@@ -581,13 +582,13 @@ a, button, .btn, summary, label { touch-action: manipulation; }
 /* =========================================================
    Daylight theme for every page (matches the home page)
    ========================================================= */
-:root { --bg: #FFFBF6; --line: #EFE3D8; --line-2: #E4D3C4; --warm-tint: #FFF3E9; --warm-edge: #F6DCC6; }
+:root { --bg: #FFFBF6; --line: #EFD8D8; --line-2: #E4C4C4; --warm-tint: #FFF3E9; --warm-edge: #F6C6C6; }
 .section-tint { background: var(--warm-tint); border-block: 1px solid var(--warm-edge); }
 
 /* page header: warm gradient + soft sun glow */
-.page-hero { position: relative; overflow: hidden; isolation: isolate; background: radial-gradient(60% 120% at 95% 10%, #FFE3CC 0, rgba(255,227,204,0) 70%), linear-gradient(180deg, #FFF6EE 0%, var(--bg) 100%); border-bottom: 1px solid var(--warm-edge); }
+.page-hero { position: relative; overflow: hidden; isolation: isolate; background: radial-gradient(60% 120% at 95% 10%, #FFCCCC 0, rgba(255,204,204,0) 70%), linear-gradient(180deg, #FFF6EE 0%, var(--bg) 100%); border-bottom: 1px solid var(--warm-edge); }
 .page-hero::after { content: ""; position: absolute; z-index: -1; right: max(24px, calc(50% - 600px)); top: 50%; width: clamp(170px, 19vw, 250px); aspect-ratio: 1; border-radius: 50%; transform: translateY(-50%);
-  background: radial-gradient(circle at 50% 45%, #FFB57E, #FF8A3D 55%, #FF751F); box-shadow: 0 24px 60px -24px rgba(255,117,31,.6), 0 0 0 16px rgba(255,138,61,.10), 0 0 0 36px rgba(255,138,61,.06); pointer-events: none; }
+  background: radial-gradient(circle at 50% 45%, #FF7F7E, #FF3E3D 55%, #FF3231); box-shadow: 0 24px 60px -24px rgba(255,50,49,.6), 0 0 0 16px rgba(255,62,61,.10), 0 0 0 36px rgba(255,62,61,.06); pointer-events: none; }
 @media (max-width: 1024px) { .page-hero::after { width: 150px; right: -30px; opacity: .6; } }
 @media (max-width: 760px) { .page-hero::after { width: 120px; right: -50px; top: 18px; transform: none; opacity: .35; } }
 
@@ -599,12 +600,12 @@ a, button, .btn, summary, label { touch-action: manipulation; }
 
 /* cards and panels: warm edges, orange on hover */
 .product-card, .card, .filters { border-color: var(--line); }
-.product-card:hover { border-color: #F3C6A2; }
+.product-card:hover { border-color: #F3A2A2; }
 .product-media, .cat-img { background: radial-gradient(75% 75% at 50% 42%, #FFFFFF 0%, #FFF1E6 100%); }
 .filters { background: rgba(255,251,246,.95); }
 
 /* call-to-action panels: orange like the home page */
-.cta-band { background: linear-gradient(120deg, var(--brand), #FF9446); color: #2A1405; }
+.cta-band { background: linear-gradient(120deg, var(--brand), #FF4746); color: #2A1405; }
 .cta-band h2 { color: var(--on-brand); }
 .cta-band p { color: #2A1405; }
 .cta-band .btn-sun { background: var(--navy); color: #fff; box-shadow: none; }
@@ -615,7 +616,7 @@ a, button, .btn, summary, label { touch-action: manipulation; }
 .cta-band :focus-visible { outline-color: var(--on-brand); }
 
 /* ---------- Single product pages (/product/…) ---------- */
-.pd-hero { padding-block: clamp(1.2rem, 3vw, 2rem) clamp(2rem, 5vw, 3.5rem); background: radial-gradient(60% 90% at 90% 20%, #FFE3CC 0, rgba(255,227,204,0) 70%), linear-gradient(180deg, #FFF6EE, var(--bg)); border-bottom: 1px solid var(--warm-edge); }
+.pd-hero { padding-block: clamp(1.2rem, 3vw, 2rem) clamp(2rem, 5vw, 3.5rem); background: radial-gradient(60% 90% at 90% 20%, #FFCCCC 0, rgba(255,204,204,0) 70%), linear-gradient(180deg, #FFF6EE, var(--bg)); border-bottom: 1px solid var(--warm-edge); }
 .pd-grid { display: grid; grid-template-columns: 1fr 1.05fr; gap: clamp(1.5rem, 4vw, 3.5rem); align-items: start; margin-top: 1rem; }
 .pd-media { position: relative; background: radial-gradient(75% 75% at 50% 42%, #FFFFFF 0%, #FFF1E6 100%); border: 1px solid var(--line); border-radius: var(--radius-lg); padding: clamp(1rem, 3vw, 2rem); aspect-ratio: 1; display: grid; place-items: center; }
 .pd-media img { width: 100%; height: 100%; object-fit: contain; mix-blend-mode: multiply; }
@@ -680,3 +681,65 @@ a.tile-price[href*="wa.me"] h3, a.tile-price[href*="wa.me"] span { color: #fff; 
 a.tile-price[href*="wa.me"] p { color: #fff; }
 a.tile-price[href*="wa.me"]:hover { background: var(--wa-green); color: #fff; }
 @media (prefers-reduced-motion: reduce) { a.btn[href*="wa.me"], .btn-wa, .wa-float { transition: none; } a.btn[href*="wa.me"]:hover, .btn-wa:hover, .wa-float:hover { transform: none; } }
+
+/* =========================================================
+   Banner theme (Dec 2026): red & white with Poppins, to match the SunGo banner.
+   Solid red areas that carry text use --red-deep (#E02320) so white text stays readable (4.7:1).
+   ========================================================= */
+:root {
+  --font-display: "Poppins", "Poppins Fallback", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --font-body: "Poppins", "Poppins Fallback", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --bg: #FFFFFF;
+  --red-deep: #E02320; --red-deeper: #C81A19;
+  --navy: var(--red-deep);
+  --accent: #B00B0A; --accent-soft: #FFEDED;
+  --slate: #8A8F98; --slate-soft: #F6F6F7;
+  --line: #F0E2E2; --line-2: #E9CDCD;
+}
+body { background: #FFFFFF; }
+a:hover { color: #8A0807; }
+h1, h2, h3, h4 { letter-spacing: -0.015em; }
+
+/* red solid areas: white text */
+.skip-link, .btn-sun, .main-nav .mobile-cta a, .vf-num, .badge-official, .page-hero > .wrap > .badge, .page-hero .badge-official,
+.brand-rows em, .ol-tag:not(.alt), .day-pill span, .ds-brand span, .tile-price, .dealer:hover .arrow { background: var(--red-deep); color: #fff; }
+.btn-sun:hover, .main-nav .mobile-cta a:hover { background: var(--red-deeper); color: #fff; }
+.btn-sun { box-shadow: 0 6px 16px rgba(224,35,32,.25); }
+.badge-soon { background: #3F3F46; color: #fff; }
+
+/* top bar and footer: red with white text */
+.topbar, body.theme-day .topbar { background: var(--red-deep); color: #fff; }
+.topbar-dealer a, .topbar a { color: #fff; }
+.topbar a:hover { color: #fff; text-decoration: underline; }
+.site-footer { background: var(--red-deep); color: #fff; }
+.site-footer a { color: #fff; }
+.site-footer a:hover { color: #fff; text-decoration: underline; }
+.footer-bottom { border-top-color: rgba(255,255,255,.3); }
+
+/* white backgrounds (no cream) */
+.page-hero, .pd-hero { background: #FFFFFF; }
+.product-media, .cat-img, .pd-media { background: radial-gradient(75% 75% at 50% 42%, #FFFFFF 0%, #FFF4F4 100%); }
+.hv-glow { background: radial-gradient(closest-side, rgba(255,50,49,.18), rgba(255,50,49,0)); }
+
+/* banner-style boxes: solid red, white text */
+.cta-band { background: var(--red-deep); color: #fff; }
+.cta-band h2, .cta-band h3, .cta-band p, .cta-band strong { color: #fff; }
+.cta-band .btn-sun { background: #fff; color: var(--red-deep); }
+.cta-band .btn-sun:hover { background: #FFEDED; color: var(--red-deeper); }
+
+/* banner-style pills: white with a red outline */
+.filter-chip, .brand-list a, .city-list li, .bat-jump a { border: 1.5px solid #F2B8B7; border-radius: 999px; }
+.filter-chip:hover, .brand-list a:hover, .bat-jump a:hover { border-color: var(--brand); color: var(--ink); }
+.filter-chip[aria-pressed="true"], .bat-jump li:nth-child(-n+3) a, .city-list li.home-city { background: var(--red-deep); border-color: var(--red-deep); color: #fff; }
+.cat-title span, .bat-brand-head .count, .data-table thead th { background: var(--red-deep); color: #fff; }
+
+/* forms and focus */
+.field input:focus, .field select:focus, .field textarea:focus { border-color: var(--red-deep); box-shadow: 0 0 0 4px rgba(224,35,32,.16); }
+.radio-row label:has(input:checked) { border-color: var(--red-deep); background: #FFF5F5; }
+.section-tint { background: #FFFFFF; border-block: 1px solid var(--line); }
+.filters { background: rgba(255,255,255,.96); }
+.vf-tip { background: #FFF5F5; }
+.pd-specs th { background: #FAFAFA; }
+.cta-band .btn-outline { background: transparent; color: #FFFFFF; border-color: rgba(255,255,255,.75); }
+.cta-band .btn-outline:hover { background: rgba(255,255,255,.12); color: #FFFFFF; border-color: #FFFFFF; }
+.filter-chip[aria-pressed="true"] span { color: #FFFFFF; }

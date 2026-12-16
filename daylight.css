@@ -10,20 +10,20 @@ body.theme-day .nav-toggle { color: var(--ink); border-color: var(--line); }
   body.theme-day .main-nav > ul > li > a:hover, body.theme-day .main-nav .nav-btn:hover, body.theme-day .has-menu.open > .nav-btn { background: var(--slate-soft); color: var(--ink); }
 }
 /* hero */
-.day-hero { background: radial-gradient(70% 90% at 85% 40%, #FFE3CC 0, rgba(255,227,204,0) 70%), linear-gradient(180deg, #FFF6EE, #FFFBF6); overflow: hidden; }
+.day-hero { background: radial-gradient(70% 90% at 85% 40%, #FFCCCC 0, rgba(255,204,204,0) 70%), linear-gradient(180deg, #FFF6EE, #FFFBF6); overflow: hidden; }
 .day-grid { display: grid; grid-template-columns: 1.05fr 1fr; gap: 2rem; align-items: center; padding-block: clamp(2.5rem, 6vw, 5rem); }
-.day-pill { display: inline-flex; align-items: center; gap: .6rem; margin: 0; padding: .35rem .9rem .35rem .35rem; border-radius: 999px; background: #fff; border: 1px solid #F6D9C2; font-size: .88rem; font-weight: 600; color: var(--ink); box-shadow: var(--shadow-sm); }
+.day-pill { display: inline-flex; align-items: center; gap: .6rem; margin: 0; padding: .35rem .9rem .35rem .35rem; border-radius: 999px; background: #fff; border: 1px solid #F6C2C2; font-size: .88rem; font-weight: 600; color: var(--ink); box-shadow: var(--shadow-sm); }
 .day-pill span { background: var(--brand); color: var(--on-brand); border-radius: 999px; padding: .2rem .7rem; font-size: .78rem; }
 .day-hero h1 { font-size: clamp(2.3rem, 5vw, 4.1rem); line-height: 1.05; letter-spacing: -.03em; margin: 1.1rem 0 1rem; color: var(--ink); }
-.day-hero h1 span { color: var(--brand-text); background: linear-gradient(transparent 62%, #FFD3B0 62%); padding: 0 .1em; }
+.day-hero h1 span { color: var(--brand-text); background: linear-gradient(transparent 62%, #FFB0B0 62%); padding: 0 .1em; }
 .day-hero .lead { font-size: 1.08rem; color: var(--muted); max-width: 540px; line-height: 1.65; }
 .day-hero .hero-actions { margin-top: 1.8rem; }
 .day-facts { list-style: none; margin: 2rem 0 0; padding: 0; display: flex; gap: 2.2rem; flex-wrap: wrap; }
 .day-facts b { display: block; font-family: var(--font-display); font-size: 1.7rem; color: var(--ink); line-height: 1.1; }
 .day-facts span { font-size: .88rem; color: var(--muted); }
 .day-stage { position: relative; aspect-ratio: 1 / .95; }
-.day-disc { position: absolute; inset: 6% 4% 2%; border-radius: 50%; background: radial-gradient(circle at 50% 45%, #FFB57E, #FF8A3D 55%, #FF751F); box-shadow: 0 40px 80px -30px rgba(255,117,31,.6); }
-.day-stage img { position: absolute; height: auto; filter: drop-shadow(0 26px 26px rgba(80,30,0,.28)); }
+.day-disc { position: absolute; inset: 6% 4% 2%; border-radius: 50%; background: radial-gradient(circle at 50% 45%, #FF7F7E, #FF3E3D 55%, #FF3231); box-shadow: 0 40px 80px -30px rgba(255,50,49,.6); }
+.day-stage img { position: absolute; height: auto; filter: drop-shadow(0 26px 26px rgba(80,0,0,.28)); }
 .ds-panel { width: 22%; left: 6%; bottom: 6%; }
 .ds-inv { width: 50%; left: 18%; bottom: 4%; }
 .ds-bat { width: 32%; right: 6%; bottom: 3%; }
@@ -38,7 +38,7 @@ body.theme-day .nav-toggle { color: var(--ink); border-color: var(--line); }
 @media (max-width: 560px) { .day-hero .hero-actions .btn { flex: 1 1 100%; } .ds-card { display: none; } }
 /* sections: light versions */
 body.theme-day .section-tint { background: #FFF3E9; }
-body.theme-day .tile-inv { background: linear-gradient(160deg, #FFE3CC, #FFC9A0); color: var(--ink); }
+body.theme-day .tile-inv { background: linear-gradient(160deg, #FFCCCC, #FFA0A0); color: var(--ink); }
 body.theme-day .tile-inv h3 { color: var(--ink); } body.theme-day .tile-inv p { color: #5A4030; } body.theme-day .tile-inv .go { color: var(--brand-text); }
 body.theme-day .tile-bat { background: #fff; border: 1px solid var(--line); }
 body.theme-day .section-dark { background: #fff; color: var(--ink); border-block: 1px solid var(--line); }
@@ -66,7 +66,7 @@ body.theme-day .more-brands p { color: var(--muted); } body.theme-day .more-bran
 .ds-solis { width: 21%; left: 8%; bottom: 7%; }
 .ds-goodwe { width: 40%; left: 27%; bottom: 14%; }
 .ds-pylon { width: 33%; right: 2%; bottom: 6%; }
-.ds-brand { position: absolute; z-index: 2; left: 50%; bottom: -1.4rem; transform: translateX(-50%); white-space: nowrap; display: inline-flex; align-items: center; gap: .5rem; min-height: 44px; padding: .3rem 1rem .3rem .35rem; border-radius: 999px; background: #fff; border: 1px solid #F6D9C2; box-shadow: var(--shadow); font-weight: 600; font-size: .92rem; color: var(--ink); text-decoration: none; }
+.ds-brand { position: absolute; z-index: 2; left: 50%; bottom: -1.4rem; transform: translateX(-50%); white-space: nowrap; display: inline-flex; align-items: center; gap: .5rem; min-height: 44px; padding: .3rem 1rem .3rem .35rem; border-radius: 999px; background: #fff; border: 1px solid #F6C2C2; box-shadow: var(--shadow); font-weight: 600; font-size: .92rem; color: var(--ink); text-decoration: none; }
 .ds-brand:hover { border-color: var(--brand); color: var(--brand-text); }
 .ds-brand span { background: var(--brand); color: var(--on-brand); border-radius: 999px; padding: .25rem .7rem; font-size: .76rem; }
 .ds-brand span.alt { background: var(--slate-soft); color: #33505F; }
@@ -74,9 +74,9 @@ body.theme-day .more-brands p { color: var(--muted); } body.theme-day .more-bran
 .ds-controls { display: flex; align-items: center; justify-content: center; gap: .5rem; margin-top: 2.2rem; }
 .ds-dots { display: flex; }
 .ds-dot { width: 28px; height: 44px; border: 0; padding: 0; background: none; cursor: pointer; position: relative; }
-.ds-dot::after { content: ""; position: absolute; left: 50%; top: 50%; width: 9px; height: 9px; border-radius: 50%; background: #E4C3A9; transform: translate(-50%, -50%); transition: width .3s, background .3s, border-radius .3s; }
+.ds-dot::after { content: ""; position: absolute; left: 50%; top: 50%; width: 9px; height: 9px; border-radius: 50%; background: #E4A9A9; transform: translate(-50%, -50%); transition: width .3s, background .3s, border-radius .3s; }
 .ds-dot.is-active::after { width: 22px; border-radius: 99px; background: var(--brand); }
-.ds-play { width: 44px; height: 44px; display: grid; place-items: center; border-radius: 50%; border: 1px solid #F0D5C0; background: #fff; color: var(--ink); cursor: pointer; }
+.ds-play { width: 44px; height: 44px; display: grid; place-items: center; border-radius: 50%; border: 1px solid #F0C0C0; background: #fff; color: var(--ink); cursor: pointer; }
 .ds-play:hover { border-color: var(--brand); }
 .ds-play svg { width: 18px; height: 18px; } .ds-play .i-play { display: none; }
 .day-show.is-paused .ds-play .i-play { display: block; } .day-show.is-paused .ds-play .i-pause { display: none; }
@@ -85,3 +85,18 @@ body.theme-day .more-brands p { color: var(--muted); } body.theme-day .more-bran
 @media (max-width: 900px) { .day-show { max-width: 440px; width: 100%; margin: 0 auto; } .day-stage { max-width: none; } }
 @media (max-width: 560px) { .ds-brand { font-size: .84rem; } .ds-controls { margin-top: 2rem; } }
 @media (prefers-reduced-motion: reduce) { .dsc, .dsc img { transition: none !important; transform: none !important; } }
+
+/* Banner theme (Dec 2026): white backgrounds, solid red boxes with white text, red outlines */
+body.theme-day, body.theme-day .section-tint, .day-hero { background: #FFFFFF; }
+body.theme-day .section-tint { border-block: 1px solid var(--line); }
+body.theme-day .tile-inv { background: var(--red-deep); color: #fff; }
+body.theme-day .tile-inv h3, body.theme-day .tile-inv p, body.theme-day .tile-inv .go { color: #fff; }
+.tile-bat { background: #FFFFFF; border: 1.5px solid #F2B8B7; }
+body.theme-day .dealer { background: #FFFFFF; border: 1.5px solid #F2B8B7; }
+body.theme-day .dealer:hover { background: #FFF5F5; border-color: var(--red-deep); }
+body.theme-day .main-nav > ul > li > a:hover, body.theme-day .main-nav .nav-btn:hover, body.theme-day .has-menu.open > .nav-btn { background: #FFF0F0; }
+.bill-cta { background: var(--red-deep); color: #fff; }
+.bill-cta h2, .bill-cta p { color: #fff; }
+.bill-cta .btn-line { color: #fff; border-color: rgba(255,255,255,.85); }
+.bill-cta .btn-line:hover { background: rgba(255,255,255,.12); color: #fff; }
+.day-pill { border-color: #F2B8B7; }
