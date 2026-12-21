@@ -42,7 +42,7 @@
       label.querySelector(".ol-tag").classList.toggle("alt", d.official !== "1");
       label.querySelector(".ol-brand").textContent = d.brand;
       label.querySelector(".ol-name").textContent = d.name;
-      label.querySelector(".ol-price").textContent = d.price ? fmt(+d.price) : "Ask Today’s Price";
+      label.querySelector(".ol-price").textContent = d.price ? fmt(+d.price) : (box.dataset.askLabel || "Ask Today’s Price");
       items.forEach((el, i) => { el.classList.toggle("is-front", i === bi); el.querySelector("a").tabIndex = i === bi ? 0 : -1; });
     }
   };

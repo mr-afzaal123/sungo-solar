@@ -60,7 +60,7 @@ function productCard(p, brand) {
         <ul class="spec-chips">${chips}</ul>
         ${priceHtml}
         <div class="product-actions">
-          <a class="btn btn-wa btn-sm" href="${SUNGO.waLink(waMsg)}" target="_blank" rel="noopener">${WA_ICON} ${p.price ? "Order" : "Ask Price"}</a>
+          <a class="btn btn-wa btn-sm" href="${SUNGO.waLink(waMsg)}" target="_blank" rel="noopener">${WA_ICON} ${p.price ? "Order" : "Get Today’s Price"}</a>
           <a class="btn btn-outline btn-sm" href="tel:+923358140422" aria-label="Call about ${name}">${PHONE_ICON}</a>
         </div>
       </div>
