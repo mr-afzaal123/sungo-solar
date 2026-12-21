@@ -8,8 +8,7 @@
       "batteries"
     ],
     "logo": "",
-    "page": "/brands/knox",
-    "description": "DRAFT — short brand description for client to supply."
+    "page": "/brands/knox"
   },
   {
     "id": "itel",
@@ -20,8 +19,7 @@
       "batteries"
     ],
     "logo": "",
-    "page": "/brands/itel",
-    "description": "DRAFT — short brand description for client to supply."
+    "page": "/brands/itel"
   },
   {
     "id": "photon",
@@ -32,8 +30,7 @@
       "batteries"
     ],
     "logo": "",
-    "page": "/brands/photon",
-    "description": "DRAFT — short brand description for client to supply."
+    "page": "/brands/photon"
   },
   {
     "id": "maxpower",
@@ -43,8 +40,7 @@
       "inverters"
     ],
     "logo": "",
-    "page": "/brands/maxpower",
-    "description": "DRAFT — short brand description for client to supply."
+    "page": "/brands/maxpower"
   },
   {
     "id": "solis",
@@ -55,8 +51,7 @@
       "batteries"
     ],
     "logo": "",
-    "page": "/brands/solis",
-    "description": "DRAFT — short brand description for client to supply."
+    "page": "/brands/solis"
   },
   {
     "id": "goodwe",
@@ -67,8 +62,7 @@
       "batteries"
     ],
     "logo": "",
-    "page": "/brands/goodwe",
-    "description": "DRAFT — short brand description for client to supply."
+    "page": "/brands/goodwe"
   },
   {
     "id": "sofar",
@@ -79,8 +73,7 @@
       "batteries"
     ],
     "logo": "",
-    "page": "/brands/sofar",
-    "description": "DRAFT — short brand description for client to supply."
+    "page": "/brands/sofar"
   },
   {
     "id": "ns",
@@ -90,8 +83,7 @@
       "inverters"
     ],
     "logo": "",
-    "page": "/brands/ns",
-    "description": "DRAFT — short brand description for client to supply."
+    "page": "/brands/ns"
   },
   {
     "id": "pylontech",
@@ -101,8 +93,7 @@
       "batteries"
     ],
     "logo": "",
-    "page": "/brands/pylontech",
-    "description": "DRAFT — short brand description for client to supply."
+    "page": "/brands/pylontech"
   },
   {
     "id": "volnex",
@@ -112,8 +103,7 @@
       "batteries"
     ],
     "logo": "",
-    "page": "/brands/volnex",
-    "description": "DRAFT — short brand description for client to supply."
+    "page": "/brands/volnex"
   },
   {
     "id": "pytes",
@@ -123,8 +113,7 @@
       "batteries"
     ],
     "logo": "",
-    "page": "/brands/pytes",
-    "description": "DRAFT — short brand description for client to supply."
+    "page": "/brands/pytes"
   },
   {
     "id": "royal",
@@ -134,8 +123,7 @@
       "batteries"
     ],
     "logo": "",
-    "page": "/brands/royal",
-    "description": "DRAFT — short brand description for client to supply."
+    "page": "/brands/royal"
   },
   {
     "id": "hisel",
@@ -145,8 +133,7 @@
       "batteries"
     ],
     "logo": "",
-    "page": "/brands/hisel",
-    "description": "DRAFT — short brand description for client to supply."
+    "page": "/brands/hisel"
   },
   {
     "id": "longi",
@@ -156,8 +143,7 @@
       "solar-panels"
     ],
     "logo": "",
-    "page": "/brands/longi",
-    "description": "DRAFT — short brand description for client to supply."
+    "page": "/brands/longi"
   },
   {
     "id": "jinko",
@@ -167,8 +153,7 @@
       "solar-panels"
     ],
     "logo": "",
-    "page": "/brands/jinko",
-    "description": "DRAFT — short brand description for client to supply."
+    "page": "/brands/jinko"
   },
   {
     "id": "canadian",
@@ -178,8 +163,7 @@
       "solar-panels"
     ],
     "logo": "",
-    "page": "/brands/canadian",
-    "description": "DRAFT — short brand description for client to supply."
+    "page": "/brands/canadian"
   },
   {
     "id": "aiko",
@@ -189,8 +173,7 @@
       "solar-panels"
     ],
     "logo": "",
-    "page": "/brands/aiko",
-    "description": "DRAFT — short brand description for client to supply."
+    "page": "/brands/aiko"
   },
   {
     "id": "risen",
@@ -200,8 +183,7 @@
       "solar-panels"
     ],
     "logo": "",
-    "page": "/brands/risen",
-    "description": "DRAFT — short brand description for client to supply."
+    "page": "/brands/risen"
   },
   {
     "id": "ja",
@@ -211,8 +193,7 @@
       "solar-panels"
     ],
     "logo": "",
-    "page": "/brands/ja",
-    "description": "DRAFT — short brand description for client to supply."
+    "page": "/brands/ja"
   },
   {
     "id": "astronergy",
@@ -222,8 +203,7 @@
       "solar-panels"
     ],
     "logo": "",
-    "page": "/brands/astronergy",
-    "description": "DRAFT — short brand description for client to supply."
+    "page": "/brands/astronergy"
   },
   {
     "id": "jesko",
@@ -233,9 +213,7 @@
       "solar-panels"
     ],
     "logo": "",
-    "page": "/brands/jesko",
-    "description": "DRAFT — short brand description for client to supply.",
-    "confirmNote": "Confirm brand spelling"
+    "page": "/brands/jesko"
   },
   {
     "id": "crown",

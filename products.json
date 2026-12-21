@@ -346,8 +346,7 @@
     },
     "stock": "ready",
     "image": "images/product-sofar-16kw.webp",
-    "featured": false,
-    "confirmNote": "Confirm: 16kW inverter, or the 16kW battery from the lithium list?"
+    "featured": false
   },
   {
     "id": "sofar-51v",
@@ -538,8 +537,7 @@
     },
     "stock": "ready",
     "image": "images/product-panel-jesko-585w.webp",
-    "featured": false,
-    "confirmNote": "Confirm brand spelling"
+    "featured": false
   },
   {
     "id": "risen-740w-hjt",
@@ -578,10 +576,7 @@
     },
     "stock": "ready",
     "image": "images/product-knox-powerwall-3-0-24v.webp",
-    "featured": true,
-    "price": 127000,
-    "retailPrice": 135000,
-    "priceSource": "Knox price list 20 Aug 2026 (wholesale)"
+    "featured": true
   },
   {
     "id": "knox-powerwall-6-0-51v",
@@ -596,10 +591,7 @@
     },
     "stock": "ready",
     "image": "images/product-knox-powerwall-6-0-51v.webp",
-    "featured": true,
-    "price": 223000,
-    "retailPrice": 235000,
-    "priceSource": "Knox price list 20 Aug 2026 (wholesale)"
+    "featured": true
   },
   {
     "id": "knox-powerwall-4-15",
@@ -614,10 +606,7 @@
     },
     "stock": "order",
     "image": "images/product-knox-powerwall-4-15.webp",
-    "featured": false,
-    "price": 130000,
-    "retailPrice": 140000,
-    "priceSource": "Knox price list 20 Aug 2026 (wholesale)"
+    "featured": false
   },
   {
     "id": "knox-powerwall-6-11-51v",
@@ -632,10 +621,7 @@
     },
     "stock": "ready",
     "image": "images/product-knox-powerwall-6-11-51v.webp",
-    "featured": false,
-    "price": 228000,
-    "retailPrice": 240000,
-    "priceSource": "Knox price list 20 Aug 2026 (wholesale)"
+    "featured": false
   },
   {
     "id": "knox-powerbase-10",
@@ -650,10 +636,7 @@
     },
     "stock": "order",
     "image": "images/product-knox-powerbase-10.webp",
-    "featured": false,
-    "price": 435000,
-    "retailPrice": 455000,
-    "priceSource": "Knox price list 20 Aug 2026 (wholesale)"
+    "featured": false
   },
   {
     "id": "knox-powerbase-16kwh",
@@ -667,10 +650,7 @@
     },
     "stock": "ready",
     "image": "images/product-knox-powerbase-16kwh.webp",
-    "featured": false,
-    "price": 575000,
-    "retailPrice": 595000,
-    "priceSource": "Knox price list 20 Aug 2026 (wholesale)"
+    "featured": false
   },
   {
     "id": "knox-powerbase-32",
@@ -684,10 +664,7 @@
     },
     "stock": "order",
     "image": "images/product-knox-powerbase-32.webp",
-    "featured": false,
-    "price": 1100000,
-    "retailPrice": 1140000,
-    "priceSource": "Knox price list 20 Aug 2026 (wholesale)"
+    "featured": false
   },
   {
     "id": "knox-hv-box-52ah",
@@ -700,10 +677,7 @@
     },
     "stock": "order",
     "image": "images/product-knox-hv-box-52ah.webp",
-    "featured": false,
-    "price": 218400,
-    "retailPrice": 231000,
-    "priceSource": "Knox price list 20 Aug 2026 (wholesale)"
+    "featured": false
   },
   {
     "id": "knox-hv-box-100ah",
@@ -716,10 +690,7 @@
     },
     "stock": "order",
     "image": "images/product-knox-hv-box-100ah.webp",
-    "featured": false,
-    "price": 260000,
-    "retailPrice": 275000,
-    "priceSource": "Knox price list 20 Aug 2026 (wholesale)"
+    "featured": false
   },
   {
     "id": "knox-powerstack-5-hv",
@@ -733,10 +704,7 @@
     },
     "stock": "order",
     "image": "images/product-knox-powerstack-5-hv.webp",
-    "featured": false,
-    "price": 306800,
-    "retailPrice": 324500,
-    "priceSource": "Knox price list 20 Aug 2026 (wholesale)"
+    "featured": false
   },
   {
     "id": "knox-powerstack-10-hv",
@@ -750,10 +718,7 @@
     },
     "stock": "order",
     "image": "images/product-knox-powerstack-10-hv.webp",
-    "featured": false,
-    "price": 579280,
-    "retailPrice": 612700,
-    "priceSource": "Knox price list 20 Aug 2026 (wholesale)"
+    "featured": false
   },
   {
     "id": "knox-hv-base-52ah",
@@ -765,10 +730,7 @@
     },
     "stock": "order",
     "image": "images/product-knox-hv-base-52ah.webp",
-    "featured": false,
-    "price": 47840,
-    "retailPrice": 50600,
-    "priceSource": "Knox price list 20 Aug 2026 (wholesale)"
+    "featured": false
   },
   {
     "id": "knox-hv-base-100ah",
@@ -780,10 +742,7 @@
     },
     "stock": "order",
     "image": "images/product-knox-hv-base-100ah.webp",
-    "featured": false,
-    "price": 57200,
-    "retailPrice": 60500,
-    "priceSource": "Knox price list 20 Aug 2026 (wholesale)"
+    "featured": false
   },
   {
     "id": "knox-hv-pack-21kwh",
@@ -797,10 +756,7 @@
     },
     "stock": "order",
     "image": "images/product-knox-hv-pack-21kwh.webp",
-    "featured": false,
-    "price": 1493440,
-    "retailPrice": 1579600,
-    "priceSource": "Knox price list 20 Aug 2026 (wholesale)"
+    "featured": false
   },
   {
     "id": "knox-hv-pack-32kwh",
@@ -814,10 +770,7 @@
     },
     "stock": "order",
     "image": "images/product-knox-hv-pack-32kwh.webp",
-    "featured": false,
-    "price": 2107040,
-    "retailPrice": 2228600,
-    "priceSource": "Knox price list 20 Aug 2026 (wholesale)"
+    "featured": false
   },
   {
     "id": "knox-hv-pack-51kwh",
@@ -831,10 +784,7 @@
     },
     "stock": "order",
     "image": "images/product-knox-hv-pack-51kwh.webp",
-    "featured": false,
-    "price": 3213600,
-    "retailPrice": 3399000,
-    "priceSource": "Knox price list 20 Aug 2026 (wholesale)"
+    "featured": false
   },
   {
     "id": "knox-hv-pack-61kwh",
@@ -848,10 +798,7 @@
     },
     "stock": "order",
     "image": "images/product-knox-hv-pack-61kwh.webp",
-    "featured": false,
-    "price": 3792880,
-    "retailPrice": 4011700,
-    "priceSource": "Knox price list 20 Aug 2026 (wholesale)"
+    "featured": false
   },
   {
     "id": "knox-system-zapher-30kw-20kwh",
@@ -865,10 +812,7 @@
     },
     "stock": "order",
     "image": "images/product-knox-system-zapher-30kw-20kwh.webp",
-    "featured": false,
-    "price": 2481440,
-    "retailPrice": 2624600,
-    "priceSource": "Knox price list 20 Aug 2026 (wholesale)"
+    "featured": false
   },
   {
     "id": "knox-system-zapher-30kw-30kwh",
@@ -882,10 +826,7 @@
     },
     "stock": "order",
     "image": "images/product-knox-system-zapher-30kw-30kwh.webp",
-    "featured": false,
-    "price": 3095040,
-    "retailPrice": 3273600,
-    "priceSource": "Knox price list 20 Aug 2026 (wholesale)"
+    "featured": false
   },
   {
     "id": "knox-system-zapher-50kw-50kwh",
@@ -899,10 +840,7 @@
     },
     "stock": "order",
     "image": "images/product-knox-system-zapher-50kw-50kwh.webp",
-    "featured": false,
-    "price": 4539600,
-    "retailPrice": 4801500,
-    "priceSource": "Knox price list 20 Aug 2026 (wholesale)"
+    "featured": false
   },
   {
     "id": "knox-system-zapher-50kw-60kwh",
@@ -916,10 +854,7 @@
     },
     "stock": "order",
     "image": "images/product-knox-system-zapher-50kw-60kwh.webp",
-    "featured": false,
-    "price": 5118880,
-    "retailPrice": 5414200,
-    "priceSource": "Knox price list 20 Aug 2026 (wholesale)"
+    "featured": false
   },
   {
     "id": "knox-pv5000-4kw",
@@ -934,10 +869,7 @@
     },
     "stock": "ready",
     "image": "images/product-knox-pv5000-4kw.webp",
-    "featured": true,
-    "price": 95000,
-    "retailPrice": 100000,
-    "priceSource": "Knox price list 20 Aug 2026 (wholesale)"
+    "featured": true
   },
   {
     "id": "knox-krypton-eco-6600",
@@ -952,10 +884,7 @@
     },
     "stock": "order",
     "image": "images/product-knox-krypton-eco-6600.webp",
-    "featured": false,
-    "price": 102000,
-    "retailPrice": 115000,
-    "priceSource": "Knox price list 20 Aug 2026 (wholesale)"
+    "featured": false
   },
   {
     "id": "knox-pv6500-4-5kw",
@@ -969,10 +898,7 @@
     },
     "stock": "ready",
     "image": "images/product-knox-pv6500-4-5kw.webp",
-    "featured": true,
-    "price": 115000,
-    "retailPrice": 125000,
-    "priceSource": "Knox price list 20 Aug 2026 (wholesale)"
+    "featured": true
   },
   {
     "id": "knox-pv9000-6-2kw",
@@ -986,10 +912,7 @@
     },
     "stock": "ready",
     "image": "images/product-knox-pv9000-6-2kw.webp",
-    "featured": true,
-    "price": 125000,
-    "retailPrice": 145000,
-    "priceSource": "SunGo price update 23 Nov 2026"
+    "featured": true
   },
   {
     "id": "knox-krypton-9055",
@@ -1004,10 +927,7 @@
     },
     "stock": "order",
     "image": "images/product-knox-krypton-9055.webp",
-    "featured": false,
-    "price": 157000,
-    "retailPrice": 175000,
-    "priceSource": "Knox price list 20 Aug 2026 (wholesale)"
+    "featured": false
   },
   {
     "id": "knox-krypton-pv11008-8kw",
@@ -1022,10 +942,7 @@
     },
     "stock": "ready",
     "image": "images/product-knox-krypton-pv11008-8kw.webp",
-    "featured": false,
-    "price": 172000,
-    "retailPrice": 185000,
-    "priceSource": "Knox price list 20 Aug 2026 (wholesale)"
+    "featured": false
   },
   {
     "id": "knox-krypton-12002",
@@ -1040,10 +957,7 @@
     },
     "stock": "order",
     "image": "images/product-knox-krypton-12002.webp",
-    "featured": false,
-    "price": 247000,
-    "retailPrice": 270000,
-    "priceSource": "Knox price list 20 Aug 2026 (wholesale)"
+    "featured": false
   },
   {
     "id": "knox-krypton-13002",
@@ -1058,10 +972,7 @@
     },
     "stock": "order",
     "image": "images/product-knox-krypton-13002.webp",
-    "featured": false,
-    "price": 257000,
-    "retailPrice": 280000,
-    "priceSource": "Knox price list 20 Aug 2026 (wholesale)"
+    "featured": false
   },
   {
     "id": "knox-krypton-15002",
@@ -1076,10 +987,7 @@
     },
     "stock": "order",
     "image": "images/product-knox-krypton-15002.webp",
-    "featured": false,
-    "price": 267000,
-    "retailPrice": 290000,
-    "priceSource": "Knox price list 20 Aug 2026 (wholesale)"
+    "featured": false
   },
   {
     "id": "knox-xenon-12066",
@@ -1094,10 +1002,7 @@
     },
     "stock": "order",
     "image": "images/product-knox-xenon-12066.webp",
-    "featured": false,
-    "price": 202000,
-    "retailPrice": 225000,
-    "priceSource": "Knox price list 20 Aug 2026 (wholesale)"
+    "featured": false
   },
   {
     "id": "knox-zynex-8kw",
@@ -1112,10 +1017,7 @@
     },
     "stock": "order",
     "image": "images/product-knox-zynex-8kw.webp",
-    "featured": false,
-    "price": 320000,
-    "retailPrice": 345000,
-    "priceSource": "Knox price list 20 Aug 2026 (wholesale)"
+    "featured": false
   },
   {
     "id": "knox-zynex-10kw",
@@ -1130,10 +1032,7 @@
     },
     "stock": "order",
     "image": "images/product-knox-zynex-10kw.webp",
-    "featured": false,
-    "price": 355000,
-    "retailPrice": 375000,
-    "priceSource": "Knox price list 20 Aug 2026 (wholesale)"
+    "featured": false
   },
   {
     "id": "knox-zapher-6-6kw",
@@ -1147,10 +1046,7 @@
     },
     "stock": "order",
     "image": "images/product-knox-zapher-6-6kw.webp",
-    "featured": false,
-    "price": 195000,
-    "retailPrice": 215000,
-    "priceSource": "Knox price list 20 Aug 2026 (wholesale)"
+    "featured": false
   },
   {
     "id": "knox-zapher-pv16000-9-2kw",
@@ -1165,10 +1061,7 @@
     },
     "stock": "ready",
     "image": "images/product-knox-zapher-pv16000-9-2kw.webp",
-    "featured": false,
-    "price": 297000,
-    "retailPrice": 320000,
-    "priceSource": "Knox price list 20 Aug 2026 (wholesale)"
+    "featured": false
   },
   {
     "id": "knox-zapher-11-2kw",
@@ -1182,10 +1075,7 @@
     },
     "stock": "order",
     "image": "images/product-knox-zapher-11-2kw.webp",
-    "featured": false,
-    "price": 355000,
-    "retailPrice": 375000,
-    "priceSource": "Knox price list 20 Aug 2026 (wholesale)"
+    "featured": false
   },
   {
     "id": "knox-zapher-12kw-3p",
@@ -1200,10 +1090,7 @@
     },
     "stock": "order",
     "image": "images/product-knox-zapher-12kw-3p.webp",
-    "featured": false,
-    "price": 485000,
-    "retailPrice": 520000,
-    "priceSource": "Knox price list 20 Aug 2026 (wholesale)"
+    "featured": false
   },
   {
     "id": "knox-zapher-15kw-3p",
@@ -1218,10 +1105,7 @@
     },
     "stock": "order",
     "image": "images/product-knox-zapher-15kw-3p.webp",
-    "featured": false,
-    "price": 585000,
-    "retailPrice": 620000,
-    "priceSource": "Knox price list 20 Aug 2026 (wholesale)"
+    "featured": false
   },
   {
     "id": "knox-zapher-20kw-3p",
@@ -1236,10 +1120,7 @@
     },
     "stock": "order",
     "image": "images/product-knox-zapher-20kw-3p.webp",
-    "featured": false,
-    "price": 750000,
-    "retailPrice": 790000,
-    "priceSource": "Knox price list 20 Aug 2026 (wholesale)"
+    "featured": false
   },
   {
     "id": "knox-zapher-30kw-3p",
@@ -1254,10 +1135,7 @@
     },
     "stock": "order",
     "image": "images/product-knox-zapher-30kw-3p.webp",
-    "featured": false,
-    "price": 965000,
-    "retailPrice": 1020000,
-    "priceSource": "Knox price list 20 Aug 2026 (wholesale)"
+    "featured": false
   },
   {
     "id": "knox-zapher-50kw-3p",
@@ -1272,10 +1150,7 @@
     },
     "stock": "order",
     "image": "images/product-knox-zapher-50kw-3p.webp",
-    "featured": false,
-    "price": 1295000,
-    "retailPrice": 1350000,
-    "priceSource": "Knox price list 20 Aug 2026 (wholesale)"
+    "featured": false
   },
   {
     "id": "photon-wallx-1-25kwh",
@@ -1289,9 +1164,7 @@
     },
     "stock": "order",
     "image": "images/product-photon-wallx-1-25kwh.png",
-    "featured": false,
-    "price": 65000,
-    "priceSource": "Photon price list 1 Nov 2026"
+    "featured": false
   },
   {
     "id": "photon-wallx-2-5kwh",
@@ -1305,9 +1178,7 @@
     },
     "stock": "order",
     "image": "images/product-photon-wallx-2-5kwh.png",
-    "featured": false,
-    "price": 105000,
-    "priceSource": "Photon price list 1 Nov 2026"
+    "featured": false
   },
   {
     "id": "photon-wallx-2-6kwh",
@@ -1321,9 +1192,7 @@
     },
     "stock": "ready",
     "image": "images/product-photon-wallx-2-6kwh.png",
-    "featured": true,
-    "price": 115000,
-    "priceSource": "Photon price list 1 Nov 2026"
+    "featured": true
   },
   {
     "id": "photon-wallx-5-2kwh-24v",
@@ -1337,9 +1206,7 @@
     },
     "stock": "order",
     "image": "images/product-photon-wallx-5-2kwh-24v.png",
-    "featured": false,
-    "price": 235000,
-    "priceSource": "Photon price list 1 Nov 2026"
+    "featured": false
   },
   {
     "id": "photon-wallx-5-2kwh-51v",
@@ -1353,9 +1220,7 @@
     },
     "stock": "ready",
     "image": "images/product-photon-wallx-5-2kwh-51v.png",
-    "featured": true,
-    "price": 210000,
-    "priceSource": "Photon price list 1 Nov 2026"
+    "featured": true
   },
   {
     "id": "photon-wallx-5-12kwh-pro",
@@ -1369,9 +1234,7 @@
     },
     "stock": "order",
     "image": "images/product-photon-wallx-5-12kwh-pro.png",
-    "featured": false,
-    "price": 250000,
-    "priceSource": "Photon price list 1 Nov 2026"
+    "featured": false
   },
   {
     "id": "photon-wallx-10-4kwh",
@@ -1385,9 +1248,7 @@
     },
     "stock": "order",
     "image": "images/product-photon-wallx-10-4kwh.png",
-    "featured": false,
-    "price": 430000,
-    "priceSource": "Photon price list 1 Nov 2026"
+    "featured": false
   },
   {
     "id": "photon-wallx-16kwh-pro",
@@ -1401,9 +1262,7 @@
     },
     "stock": "order",
     "image": "images/product-photon-wallx-16kwh-pro.png",
-    "featured": false,
-    "price": 610000,
-    "priceSource": "Photon price list 1 Nov 2026"
+    "featured": false
   },
   {
     "id": "photon-aero-5kw",
@@ -1418,9 +1277,7 @@
     },
     "stock": "order",
     "image": "images/product-photon-aero-5kw.png",
-    "featured": false,
-    "price": 115000,
-    "priceSource": "Photon price list 1 Nov 2026"
+    "featured": false
   },
   {
     "id": "photon-aero-6-5kw",
@@ -1435,9 +1292,7 @@
     },
     "stock": "order",
     "image": "images/product-photon-aero-6-5kw.png",
-    "featured": false,
-    "price": 135000,
-    "priceSource": "SunGo price update 16 Nov 2026"
+    "featured": false
   },
   {
     "id": "photon-aero-8kw",
@@ -1452,9 +1307,7 @@
     },
     "stock": "order",
     "image": "images/product-photon-aero-8kw.png",
-    "featured": false,
-    "price": 225000,
-    "priceSource": "Photon price list 1 Nov 2026"
+    "featured": false
   },
   {
     "id": "photon-aero-10kw",
@@ -1469,9 +1322,7 @@
     },
     "stock": "order",
     "image": "images/product-photon-aero-10kw.png",
-    "featured": false,
-    "price": 260000,
-    "priceSource": "Photon price list 1 Nov 2026"
+    "featured": false
   },
   {
     "id": "photon-aero-12kw",
@@ -1486,9 +1337,7 @@
     },
     "stock": "order",
     "image": "images/product-photon-aero-12kw.png",
-    "featured": false,
-    "price": 270000,
-    "priceSource": "Photon price list 1 Nov 2026"
+    "featured": false
   },
   {
     "id": "photon-pi-eco-1-5kw",
@@ -1503,9 +1352,7 @@
     },
     "stock": "order",
     "image": "images/product-photon-pi-eco-1-5kw.png",
-    "featured": false,
-    "price": 55000,
-    "priceSource": "Photon price list 1 Nov 2026"
+    "featured": false
   },
   {
     "id": "photon-pi-eco-3-5kw",
@@ -1520,9 +1367,7 @@
     },
     "stock": "order",
     "image": "images/product-photon-pi-eco-3-5kw.png",
-    "featured": false,
-    "price": 68000,
-    "priceSource": "Photon price list 1 Nov 2026"
+    "featured": false
   },
   {
     "id": "photon-pi-eco-4-2kw",
@@ -1537,9 +1382,7 @@
     },
     "stock": "order",
     "image": "images/product-photon-pi-eco-4-2kw.png",
-    "featured": false,
-    "price": 85000,
-    "priceSource": "Photon price list 1 Nov 2026"
+    "featured": false
   },
   {
     "id": "photon-pi-eco-6-2kw",
@@ -1554,9 +1397,7 @@
     },
     "stock": "order",
     "image": "images/product-photon-pi-eco-6-2kw.png",
-    "featured": false,
-    "price": 105000,
-    "priceSource": "Photon price list 1 Nov 2026"
+    "featured": false
   },
   {
     "id": "photon-hpt-6kw-sp",
@@ -1571,9 +1412,7 @@
     },
     "stock": "order",
     "image": "images/product-photon-hpt-6kw.png",
-    "featured": false,
-    "price": 190000,
-    "priceSource": "Photon price list 1 Nov 2026"
+    "featured": false
   },
   {
     "id": "photon-sth-8kw-sp",
@@ -1588,9 +1427,7 @@
     },
     "stock": "order",
     "image": "images/product-photon-sth-8kw-sp.png",
-    "featured": false,
-    "price": 320000,
-    "priceSource": "Photon price list 1 Nov 2026"
+    "featured": false
   },
   {
     "id": "photon-sth-10kw-sp",

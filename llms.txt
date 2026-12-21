@@ -2,7 +2,7 @@
 
 > SunGo Solar is a solar energy company in Gujranwala, Punjab, Pakistan. It is an official dealer of Knox, itel Energy and Photon, sells solar panels, inverters and lithium batteries, and installs solar systems for homes, shops, factories and tube-wells in Gujranwala and nearby cities. Founded in 2022; more than 500 solar systems installed.
 
-Last updated: 24 November 2026. A full product and price list for AI tools is at https://sungosolar.pk/llms-full.txt
+Last updated: 21 December 2026. A full product list for AI tools is at https://sungosolar.pk/llms-full.txt
 
 ## Key facts
 
@@ -22,9 +22,9 @@ Last updated: 24 November 2026. A full product and price list for AI tools is at
 
 ## Official dealerships
 
-- Knox: hybrid inverters from 4.2 kW to 50 kW (Krypton, Krypton Eco, Xenon, Zynex and Zapher series), complete Zapher + HV battery systems, and Powerwall, Powerbase and PowerStack HV lithium batteries (2.56 kWh to 61.44 kWh). Knox prices on the website follow Knox's price list of 20 August 2026.
+- Knox: hybrid inverters from 4.2 kW to 50 kW (Krypton, Krypton Eco, Xenon, Zynex and Zapher series), complete Zapher + HV battery systems, and Powerwall, Powerbase and PowerStack HV lithium batteries (2.56 kWh to 61.44 kWh).
 - itel Energy: hybrid inverters 1.6 kW to 12 kW (1.6, 3, 4, 6, 8, 10 and 12 kW are IP54; the Sparta 6.6 kW is the only IP66 outdoor model) and lithium batteries 12V 100Ah to 16 kWh (51V 314Ah)
-- Photon: Wall X lithium batteries (1.25 kWh to 16 kWh) and Aero (IP54), Pi Eco (IP21), HPT and STH (IP66) hybrid inverters. Photon prices follow Photon's wholesale price list of 1 October 2026.
+- Photon: Wall X lithium batteries (1.25 kWh to 16 kWh) and Aero (IP54), Pi Eco (IP21), HPT and STH (IP66) hybrid inverters.
 
 ## Other brands sold
 
@@ -69,4 +69,4 @@ Last updated: 24 November 2026. A full product and price list for AI tools is at
 
 ## Product pages
 
-Every product has its own page with price, specifications, warranty and FAQs at https://sungosolar.pk/product/<product-id>.html. The full list with links is in https://sungosolar.pk/llms-full.txt
+Every product has its own page with specifications, warranty and FAQs at https://sungosolar.pk/product/<product-id>.html. The full list with links is in https://sungosolar.pk/llms-full.txt
