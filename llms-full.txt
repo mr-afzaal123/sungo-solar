@@ -38,7 +38,7 @@ Last updated: 21 December 2026. A full product list for AI tools is at https://s
 - Shop and factory solar installation
 - Tube-well (agricultural) solar
 - Net metering help
-- After-sales service, maintenance and warranty support
+- After-sales service and maintenance
 
 ## Prices
 
@@ -95,33 +95,33 @@ Prices change often and are not listed on the website or in this file. Customers
 - [Knox Krypton 9000 6.2kW Inverter](https://sungosolar.pk/product/knox-pv9000-6-2kw.html) — get today's price. Ready stock at SunGo Solar, Gujranwala. Power: 6.2kW, PV input: 9000W, Light: RGB.
 - [Knox Krypton 9055 6.5kW Inverter](https://sungosolar.pk/product/knox-krypton-9055.html) — get today's price. Available to order. Power: 6.5kW, PV input: 9000W, Battery: 48V, MPPT: Dual.
 - [Knox Krypton 11008 8kW Inverter](https://sungosolar.pk/product/knox-krypton-pv11008-8kw.html) — get today's price. Ready stock at SunGo Solar, Gujranwala. Power: 8kW, PV input: 12000W, Battery: 48V, MPPT: Dual.
-- [Knox Krypton 12002 8.5kW Inverter](https://sungosolar.pk/product/knox-krypton-12002.html) — get today's price. Available to order. Power: 8.5kW, PV input: 12000W, Screen: 7" HMI, Warranty: 3 years.
-- [Knox Krypton 13002 10kW Inverter](https://sungosolar.pk/product/knox-krypton-13002.html) — get today's price. Available to order. Power: 10kW, PV input: 13000W, Screen: 7" HMI, Warranty: 3 years.
-- [Knox Krypton 15002 11.5kW Inverter](https://sungosolar.pk/product/knox-krypton-15002.html) — get today's price. Available to order. Power: 11.5kW, PV input: 15000W, Screen: 7" HMI, Warranty: 3 years.
+- [Knox Krypton 12002 8.5kW Inverter](https://sungosolar.pk/product/knox-krypton-12002.html) — get today's price. Available to order. Power: 8.5kW, PV input: 12000W, Screen: 7" HMI.
+- [Knox Krypton 13002 10kW Inverter](https://sungosolar.pk/product/knox-krypton-13002.html) — get today's price. Available to order. Power: 10kW, PV input: 13000W, Screen: 7" HMI.
+- [Knox Krypton 15002 11.5kW Inverter](https://sungosolar.pk/product/knox-krypton-15002.html) — get today's price. Available to order. Power: 11.5kW, PV input: 15000W, Screen: 7" HMI.
 - [Knox Xenon 12066 6kW Inverter (IP66)](https://sungosolar.pk/product/knox-xenon-12066.html) — get today's price. Available to order. Power: 6kW, PV input: 12000W, Protection: IP66, Output: Dual.
 - [Knox Zynex 8kW Inverter (IP66, 3 MPPT)](https://sungosolar.pk/product/knox-zynex-8kw.html) — get today's price. Available to order. Power: 8kW, PV input: 16000W, Protection: IP66, MPPT: 3.
 - [Knox Zynex 10kW Inverter (IP66, 3 MPPT)](https://sungosolar.pk/product/knox-zynex-10kw.html) — get today's price. Available to order. Power: 10kW, PV input: 18000W, Protection: IP66, MPPT: 3.
-- [Knox Zapher 6.6kW Inverter](https://sungosolar.pk/product/knox-zapher-6-6kw.html) — get today's price. Available to order. Power: 6.6kW, PV input: 12000W, Warranty: 5 years.
-- [Knox Zapher 9.2kW Inverter (IP66)](https://sungosolar.pk/product/knox-zapher-pv16000-9-2kw.html) — get today's price. Ready stock at SunGo Solar, Gujranwala. Power: 9.2kW, PV input: 16000W, Protection: IP66, Warranty: 5 years.
-- [Knox Zapher 11.2kW Inverter](https://sungosolar.pk/product/knox-zapher-11-2kw.html) — get today's price. Available to order. Power: 11.2kW, PV input: 18000W, Warranty: 5 years.
-- [Knox Zapher 12kW Three-Phase Inverter](https://sungosolar.pk/product/knox-zapher-12kw-3p.html) — get today's price. Available to order. Power: 12kW, PV input: 18000W, Phase: 3-phase, Warranty: 5 years.
-- [Knox Zapher 15kW Three-Phase Inverter](https://sungosolar.pk/product/knox-zapher-15kw-3p.html) — get today's price. Available to order. Power: 15kW, PV input: 24000W, Phase: 3-phase, Warranty: 5 years.
-- [Knox Zapher 20kW Three-Phase Inverter](https://sungosolar.pk/product/knox-zapher-20kw-3p.html) — get today's price. Available to order. Power: 20kW, PV input: 30000W, Phase: 3-phase, Warranty: 5 years.
-- [Knox Zapher 30kW Three-Phase HV Inverter](https://sungosolar.pk/product/knox-zapher-30kw-3p.html) — get today's price. Available to order. Power: 30kW, PV input: 48000W, Phase: 3-phase, Warranty: 5 years.
-- [Knox Zapher 50kW Three-Phase HV Inverter](https://sungosolar.pk/product/knox-zapher-50kw-3p.html) — get today's price. Available to order. Power: 50kW, PV input: 65000W, Phase: 3-phase, Warranty: 5 years.
+- [Knox Zapher 6.6kW Inverter](https://sungosolar.pk/product/knox-zapher-6-6kw.html) — get today's price. Available to order. Power: 6.6kW, PV input: 12000W.
+- [Knox Zapher 9.2kW Inverter (IP66)](https://sungosolar.pk/product/knox-zapher-pv16000-9-2kw.html) — get today's price. Ready stock at SunGo Solar, Gujranwala. Power: 9.2kW, PV input: 16000W, Protection: IP66.
+- [Knox Zapher 11.2kW Inverter](https://sungosolar.pk/product/knox-zapher-11-2kw.html) — get today's price. Available to order. Power: 11.2kW, PV input: 18000W.
+- [Knox Zapher 12kW Three-Phase Inverter](https://sungosolar.pk/product/knox-zapher-12kw-3p.html) — get today's price. Available to order. Power: 12kW, PV input: 18000W, Phase: 3-phase.
+- [Knox Zapher 15kW Three-Phase Inverter](https://sungosolar.pk/product/knox-zapher-15kw-3p.html) — get today's price. Available to order. Power: 15kW, PV input: 24000W, Phase: 3-phase.
+- [Knox Zapher 20kW Three-Phase Inverter](https://sungosolar.pk/product/knox-zapher-20kw-3p.html) — get today's price. Available to order. Power: 20kW, PV input: 30000W, Phase: 3-phase.
+- [Knox Zapher 30kW Three-Phase HV Inverter](https://sungosolar.pk/product/knox-zapher-30kw-3p.html) — get today's price. Available to order. Power: 30kW, PV input: 48000W, Phase: 3-phase.
+- [Knox Zapher 50kW Three-Phase HV Inverter](https://sungosolar.pk/product/knox-zapher-50kw-3p.html) — get today's price. Available to order. Power: 50kW, PV input: 65000W, Phase: 3-phase.
 
 ### Photon (official dealer)
-- [Photon Aero 5kW Hybrid Inverter (IP54)](https://sungosolar.pk/product/photon-aero-5kw.html) — get today's price. Available to order. Power: 5kW, PV input: 9000W, Protection: IP54, Warranty: 3 yr replacement.
-- [Photon Aero 6kW Hybrid Inverter (IP54)](https://sungosolar.pk/product/photon-aero-6-5kw.html) — get today's price. Available to order. Power: 6kW, PV input: 9000W, Protection: IP54, Warranty: 3 yr replacement.
-- [Photon Aero 8kW Hybrid Inverter (IP54)](https://sungosolar.pk/product/photon-aero-8kw.html) — get today's price. Available to order. Power: 8kW, PV input: 15000W, Protection: IP54, Warranty: 3 yr replacement.
-- [Photon Aero 10kW Hybrid Inverter (IP54)](https://sungosolar.pk/product/photon-aero-10kw.html) — get today's price. Available to order. Power: 10kW, PV input: 15000W, Protection: IP54, Warranty: 3 yr replacement.
-- [Photon Aero 12kW Hybrid Inverter (IP54)](https://sungosolar.pk/product/photon-aero-12kw.html) — get today's price. Available to order. Power: 12kW, PV input: 15000W, Protection: IP54, Warranty: 3 yr replacement.
-- [Photon Pi Eco 1.5kW Hybrid Inverter (IP21)](https://sungosolar.pk/product/photon-pi-eco-1-5kw.html) — get today's price. Available to order. Power: 1.5kW, PV input: 2500W, Protection: IP21, Warranty: 2 yr replacement.
-- [Photon Pi Eco 3.5kW Hybrid Inverter (IP21)](https://sungosolar.pk/product/photon-pi-eco-3-5kw.html) — get today's price. Available to order. Power: 3.5kW, PV input: 5500W, Protection: IP21, Warranty: 2 yr replacement.
-- [Photon Pi Eco 4.2kW Hybrid Inverter (IP21)](https://sungosolar.pk/product/photon-pi-eco-4-2kw.html) — get today's price. Available to order. Power: 4.2kW, PV input: 6500W, Protection: IP21, Warranty: 2 yr replacement.
-- [Photon Pi Eco 6.2kW Hybrid Inverter (IP21)](https://sungosolar.pk/product/photon-pi-eco-6-2kw.html) — get today's price. Available to order. Power: 6.2kW, PV input: 8500W, Protection: IP21, Warranty: 2 yr replacement.
-- [Photon HPT 6kW Hybrid Inverter (IP66, single phase)](https://sungosolar.pk/product/photon-hpt-6kw-sp.html) — get today's price. Available to order. Power: 6kW, PV input: 12000W, Protection: IP66, Warranty: 5 yr replacement.
-- [Photon STH 8kW Hybrid Inverter (IP66, single phase)](https://sungosolar.pk/product/photon-sth-8kw-sp.html) — get today's price. Available to order. Power: 8kW, PV input: 16000W, Protection: IP66, Warranty: 5 yr replacement.
+- [Photon Aero 5kW Hybrid Inverter (IP54)](https://sungosolar.pk/product/photon-aero-5kw.html) — get today's price. Available to order. Power: 5kW, PV input: 9000W, Protection: IP54.
+- [Photon Aero 6kW Hybrid Inverter (IP54)](https://sungosolar.pk/product/photon-aero-6-5kw.html) — get today's price. Available to order. Power: 6kW, PV input: 9000W, Protection: IP54.
+- [Photon Aero 8kW Hybrid Inverter (IP54)](https://sungosolar.pk/product/photon-aero-8kw.html) — get today's price. Available to order. Power: 8kW, PV input: 15000W, Protection: IP54.
+- [Photon Aero 10kW Hybrid Inverter (IP54)](https://sungosolar.pk/product/photon-aero-10kw.html) — get today's price. Available to order. Power: 10kW, PV input: 15000W, Protection: IP54.
+- [Photon Aero 12kW Hybrid Inverter (IP54)](https://sungosolar.pk/product/photon-aero-12kw.html) — get today's price. Available to order. Power: 12kW, PV input: 15000W, Protection: IP54.
+- [Photon Pi Eco 1.5kW Hybrid Inverter (IP21)](https://sungosolar.pk/product/photon-pi-eco-1-5kw.html) — get today's price. Available to order. Power: 1.5kW, PV input: 2500W, Protection: IP21.
+- [Photon Pi Eco 3.5kW Hybrid Inverter (IP21)](https://sungosolar.pk/product/photon-pi-eco-3-5kw.html) — get today's price. Available to order. Power: 3.5kW, PV input: 5500W, Protection: IP21.
+- [Photon Pi Eco 4.2kW Hybrid Inverter (IP21)](https://sungosolar.pk/product/photon-pi-eco-4-2kw.html) — get today's price. Available to order. Power: 4.2kW, PV input: 6500W, Protection: IP21.
+- [Photon Pi Eco 6.2kW Hybrid Inverter (IP21)](https://sungosolar.pk/product/photon-pi-eco-6-2kw.html) — get today's price. Available to order. Power: 6.2kW, PV input: 8500W, Protection: IP21.
+- [Photon HPT 6kW Hybrid Inverter (IP66, single phase)](https://sungosolar.pk/product/photon-hpt-6kw-sp.html) — get today's price. Available to order. Power: 6kW, PV input: 12000W, Protection: IP66.
+- [Photon STH 8kW Hybrid Inverter (IP66, single phase)](https://sungosolar.pk/product/photon-sth-8kw-sp.html) — get today's price. Available to order. Power: 8kW, PV input: 16000W, Protection: IP66.
 - [Photon STH 10kW Hybrid Inverter (IP66, single phase)](https://sungosolar.pk/product/photon-sth-10kw-sp.html) — get today's price. Coming soon. Power: 10kW, Phase: 1-phase, Protection: IP66.
 - [Photon STH 12kW Hybrid Inverter (IP66, single phase)](https://sungosolar.pk/product/photon-sth-12kw-sp.html) — get today's price. Coming soon. Power: 12kW, Phase: 1-phase, Protection: IP66.
 - [Photon STH 15kW Hybrid Inverter (IP66, three phase)](https://sungosolar.pk/product/photon-sth-15kw-tp.html) — get today's price. Coming soon. Power: 15kW, Phase: 3-phase, Protection: IP66.
@@ -161,13 +161,13 @@ Prices change often and are not listed on the website or in this file. Customers
 - [itel Energy 16kWh Lithium Battery (51V 314Ah)](https://sungosolar.pk/product/itel-16kwh.html) — get today's price. Available to order. Voltage: 51V, Capacity: 16kWh, Amp-hours: 314Ah.
 
 ### Knox (official dealer)
-- [Knox Powerwall 3.0 (25.6V 100Ah)](https://sungosolar.pk/product/knox-powerwall-3-0-24v.html) — get today's price. Ready stock at SunGo Solar, Gujranwala. Voltage: 25.6V, Capacity: 2.56kWh, Warranty: 5 years.
-- [Knox Powerwall 6.0 (51.2V 100Ah)](https://sungosolar.pk/product/knox-powerwall-6-0-51v.html) — get today's price. Ready stock at SunGo Solar, Gujranwala. Voltage: 51.2V, Capacity: 5.12kWh, Rate: 1C, Warranty: 5 years.
-- [Knox Powerwall 4.15 (25.6V 100Ah)](https://sungosolar.pk/product/knox-powerwall-4-15.html) — get today's price. Available to order. Voltage: 25.6V, Capacity: 2.56kWh, Rate: 1.5C, Warranty: 5 years.
-- [Knox Powerwall 6.11 (51.2V 100Ah)](https://sungosolar.pk/product/knox-powerwall-6-11-51v.html) — get today's price. Ready stock at SunGo Solar, Gujranwala. Voltage: 51.2V, Capacity: 5.12kWh, Rate: 1.5C, Warranty: 5 years.
-- [Knox Powerbase 10 (51.2V 200Ah)](https://sungosolar.pk/product/knox-powerbase-10.html) — get today's price. Available to order. Voltage: 51.2V, Capacity: 10.24kWh, Display: Touch LCD, Warranty: 5 years.
-- [Knox Powerbase 16 (51.2V 314Ah)](https://sungosolar.pk/product/knox-powerbase-16kwh.html) — get today's price. Ready stock at SunGo Solar, Gujranwala. Voltage: 51.2V, Capacity: 16kWh, Warranty: 5 years.
-- [Knox Powerbase 32 (51.2V 628Ah)](https://sungosolar.pk/product/knox-powerbase-32.html) — get today's price. Available to order. Voltage: 51.2V, Capacity: 32kWh, Warranty: 5 years.
+- [Knox Powerwall 3.0 (25.6V 100Ah)](https://sungosolar.pk/product/knox-powerwall-3-0-24v.html) — get today's price. Ready stock at SunGo Solar, Gujranwala. Voltage: 25.6V, Capacity: 2.56kWh.
+- [Knox Powerwall 6.0 (51.2V 100Ah)](https://sungosolar.pk/product/knox-powerwall-6-0-51v.html) — get today's price. Ready stock at SunGo Solar, Gujranwala. Voltage: 51.2V, Capacity: 5.12kWh, Rate: 1C.
+- [Knox Powerwall 4.15 (25.6V 100Ah)](https://sungosolar.pk/product/knox-powerwall-4-15.html) — get today's price. Available to order. Voltage: 25.6V, Capacity: 2.56kWh, Rate: 1.5C.
+- [Knox Powerwall 6.11 (51.2V 100Ah)](https://sungosolar.pk/product/knox-powerwall-6-11-51v.html) — get today's price. Ready stock at SunGo Solar, Gujranwala. Voltage: 51.2V, Capacity: 5.12kWh, Rate: 1.5C.
+- [Knox Powerbase 10 (51.2V 200Ah)](https://sungosolar.pk/product/knox-powerbase-10.html) — get today's price. Available to order. Voltage: 51.2V, Capacity: 10.24kWh, Display: Touch LCD.
+- [Knox Powerbase 16 (51.2V 314Ah)](https://sungosolar.pk/product/knox-powerbase-16kwh.html) — get today's price. Ready stock at SunGo Solar, Gujranwala. Voltage: 51.2V, Capacity: 16kWh.
+- [Knox Powerbase 32 (51.2V 628Ah)](https://sungosolar.pk/product/knox-powerbase-32.html) — get today's price. Available to order. Voltage: 51.2V, Capacity: 32kWh.
 - [Knox PowerStack HV Box 52Ah](https://sungosolar.pk/product/knox-hv-box-52ah.html) — get today's price. Available to order. Voltage: 102–800V, Type: HV control box.
 - [Knox PowerStack HV Box 100Ah](https://sungosolar.pk/product/knox-hv-box-100ah.html) — get today's price. Available to order. Voltage: 102–800V, Type: HV control box.
 - [Knox PowerStack 5-HV Battery (5.32kWh)](https://sungosolar.pk/product/knox-powerstack-5-hv.html) — get today's price. Available to order. Voltage: 102V, Capacity: 5.32kWh, Rate: 1C.
@@ -180,14 +180,14 @@ Prices change often and are not listed on the website or in this file. Customers
 - [Knox HV Battery Pack 61.44kWh](https://sungosolar.pk/product/knox-hv-pack-61kwh.html) — get today's price. Available to order. Capacity: 61.44kWh, Modules: 10-HV × 6, Includes: HV Box + base.
 
 ### Photon (official dealer)
-- [Photon Wall X 1.25kWh (12V 100Ah)](https://sungosolar.pk/product/photon-wallx-1-25kwh.html) — get today's price. Available to order. Voltage: 12V, Capacity: 1.25kWh, Warranty: 5 yr replacement.
-- [Photon Wall X 2.5kWh (12V 200Ah)](https://sungosolar.pk/product/photon-wallx-2-5kwh.html) — get today's price. Available to order. Voltage: 12V, Capacity: 2.5kWh, Warranty: 5 yr replacement.
-- [Photon Wall X 2.6kWh (24V 100Ah)](https://sungosolar.pk/product/photon-wallx-2-6kwh.html) — get today's price. Ready stock at SunGo Solar, Gujranwala. Voltage: 24V, Capacity: 2.6kWh, Warranty: 5 yr replacement.
-- [Photon Wall X 5.2kWh (24V 200Ah)](https://sungosolar.pk/product/photon-wallx-5-2kwh-24v.html) — get today's price. Available to order. Voltage: 24V, Capacity: 5.2kWh, Warranty: 5 yr replacement.
-- [Photon Wall X 5.2kWh (51V 100Ah)](https://sungosolar.pk/product/photon-wallx-5-2kwh-51v.html) — get today's price. Ready stock at SunGo Solar, Gujranwala. Voltage: 51V, Capacity: 5.2kWh, Warranty: 5 yr replacement.
-- [Photon Wall X 5.12kWh Pro (51.2V 100Ah)](https://sungosolar.pk/product/photon-wallx-5-12kwh-pro.html) — get today's price. Available to order. Voltage: 51.2V, Capacity: 5.12kWh, Warranty: 5 yr replacement.
-- [Photon Wall X 10.4kWh (51V 200Ah)](https://sungosolar.pk/product/photon-wallx-10-4kwh.html) — get today's price. Available to order. Voltage: 51V, Capacity: 10.4kWh, Warranty: 5 yr replacement.
-- [Photon Wall X 16kWh Pro (51V 314Ah)](https://sungosolar.pk/product/photon-wallx-16kwh-pro.html) — get today's price. Available to order. Voltage: 51V, Capacity: 16kWh, Warranty: 5 yr replacement.
+- [Photon Wall X 1.25kWh (12V 100Ah)](https://sungosolar.pk/product/photon-wallx-1-25kwh.html) — get today's price. Available to order. Voltage: 12V, Capacity: 1.25kWh.
+- [Photon Wall X 2.5kWh (12V 200Ah)](https://sungosolar.pk/product/photon-wallx-2-5kwh.html) — get today's price. Available to order. Voltage: 12V, Capacity: 2.5kWh.
+- [Photon Wall X 2.6kWh (24V 100Ah)](https://sungosolar.pk/product/photon-wallx-2-6kwh.html) — get today's price. Ready stock at SunGo Solar, Gujranwala. Voltage: 24V, Capacity: 2.6kWh.
+- [Photon Wall X 5.2kWh (24V 200Ah)](https://sungosolar.pk/product/photon-wallx-5-2kwh-24v.html) — get today's price. Available to order. Voltage: 24V, Capacity: 5.2kWh.
+- [Photon Wall X 5.2kWh (51V 100Ah)](https://sungosolar.pk/product/photon-wallx-5-2kwh-51v.html) — get today's price. Ready stock at SunGo Solar, Gujranwala. Voltage: 51V, Capacity: 5.2kWh.
+- [Photon Wall X 5.12kWh Pro (51.2V 100Ah)](https://sungosolar.pk/product/photon-wallx-5-12kwh-pro.html) — get today's price. Available to order. Voltage: 51.2V, Capacity: 5.12kWh.
+- [Photon Wall X 10.4kWh (51V 200Ah)](https://sungosolar.pk/product/photon-wallx-10-4kwh.html) — get today's price. Available to order. Voltage: 51V, Capacity: 10.4kWh.
+- [Photon Wall X 16kWh Pro (51V 314Ah)](https://sungosolar.pk/product/photon-wallx-16kwh-pro.html) — get today's price. Available to order. Voltage: 51V, Capacity: 16kWh.
 
 ### Crown
 - [Crown 5.12kWh Wall Mounted (24V) Lithium Battery](https://sungosolar.pk/product/bat-crown-5-12kwh-wall-mounted-24v.html) — get today's price. Available to order. Voltage: 25.6V, Capacity: 5.12kWh, Amp-hours: 200Ah.
@@ -244,7 +244,7 @@ Prices change often and are not listed on the website or in this file. Customers
 SunGo Solar is a solar energy company in Model Town, Gujranwala, Pakistan. We sell solar panels, inverters and lithium batteries, and we install complete solar systems for homes, shops, factories and tube-wells. We started in 2022 and have installed more than 500 solar systems across Punjab.
 
 ### Is SunGo Solar an official dealer?
-Yes. SunGo Solar is an official dealer of Knox, itel Energy and Photon. We also sell other trusted brands like LONGi, Jinko, Canadian Solar, JA Solar, Solis, GoodWe and Pylontech. Buying from an official dealer means you get genuine products and help with warranty claims.
+Yes. SunGo Solar is an official dealer of Knox, itel Energy and Photon. We also sell other trusted brands like LONGi, Jinko, Canadian Solar, JA Solar, Solis, GoodWe and Pylontech. Buying from an official dealer means you get genuine products.
 
 ### What size solar system do I need for my home?
 It depends on what you want to run. As a simple guide, 3 kW runs lights, fans, a fridge and a TV. 5 kW can also run one 1.5 ton inverter AC in the daytime. 8 to 10 kW suits a bigger home with two or more ACs. Send us your electricity bill on WhatsApp and we will tell you the right size.
@@ -283,7 +283,7 @@ SunGo Solar is based in Gujranwala, and our team travels to install solar system
 You need a battery only if you want power at night or during load-shedding. If you mainly want to cut your daytime bill, an on-grid system without a battery can be enough. We will explain both options.
 
 ### What happens after installation?
-We test the whole system before we leave. After that, you can call us any time for checkups, repairs or help with warranty claims.
+We test the whole system before we leave. After that, you can call us during business hours for checkups and repairs.
 
 ### What is the fastest way to reach SunGo Solar?
 WhatsApp is the fastest way. Message us at 0335-8140422. You can also call us on the same number during business hours.

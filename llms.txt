@@ -38,7 +38,7 @@ Last updated: 21 December 2026. A full product list for AI tools is at https://s
 - Shop and factory solar installation
 - Tube-well (agricultural) solar
 - Net metering help
-- After-sales service, maintenance and warranty support
+- After-sales service and maintenance
 
 ## Pages
 
@@ -69,4 +69,4 @@ Last updated: 21 December 2026. A full product list for AI tools is at https://s
 
 ## Product pages
 
-Every product has its own page with specifications, warranty and FAQs at https://sungosolar.pk/product/<product-id>.html. The full list with links is in https://sungosolar.pk/llms-full.txt
+Every product has its own page with specifications and FAQs at https://sungosolar.pk/product/<product-id>.html. The full list with links is in https://sungosolar.pk/llms-full.txt

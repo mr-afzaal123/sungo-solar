@@ -571,8 +571,7 @@
     "category": "batteries",
     "specs": {
       "Voltage": "25.6V",
-      "Capacity": "2.56kWh",
-      "Warranty": "5 years"
+      "Capacity": "2.56kWh"
     },
     "stock": "ready",
     "image": "images/product-knox-powerwall-3-0-24v.webp",
@@ -586,8 +585,7 @@
     "specs": {
       "Voltage": "51.2V",
       "Capacity": "5.12kWh",
-      "Rate": "1C",
-      "Warranty": "5 years"
+      "Rate": "1C"
     },
     "stock": "ready",
     "image": "images/product-knox-powerwall-6-0-51v.webp",
@@ -601,8 +599,7 @@
     "specs": {
       "Voltage": "25.6V",
       "Capacity": "2.56kWh",
-      "Rate": "1.5C",
-      "Warranty": "5 years"
+      "Rate": "1.5C"
     },
     "stock": "order",
     "image": "images/product-knox-powerwall-4-15.webp",
@@ -616,8 +613,7 @@
     "specs": {
       "Voltage": "51.2V",
       "Capacity": "5.12kWh",
-      "Rate": "1.5C",
-      "Warranty": "5 years"
+      "Rate": "1.5C"
     },
     "stock": "ready",
     "image": "images/product-knox-powerwall-6-11-51v.webp",
@@ -631,8 +627,7 @@
     "specs": {
       "Voltage": "51.2V",
       "Capacity": "10.24kWh",
-      "Display": "Touch LCD",
-      "Warranty": "5 years"
+      "Display": "Touch LCD"
     },
     "stock": "order",
     "image": "images/product-knox-powerbase-10.webp",
@@ -645,8 +640,7 @@
     "category": "batteries",
     "specs": {
       "Voltage": "51.2V",
-      "Capacity": "16kWh",
-      "Warranty": "5 years"
+      "Capacity": "16kWh"
     },
     "stock": "ready",
     "image": "images/product-knox-powerbase-16kwh.webp",
@@ -659,8 +653,7 @@
     "category": "batteries",
     "specs": {
       "Voltage": "51.2V",
-      "Capacity": "32kWh",
-      "Warranty": "5 years"
+      "Capacity": "32kWh"
     },
     "stock": "order",
     "image": "images/product-knox-powerbase-32.webp",
@@ -952,8 +945,7 @@
     "specs": {
       "Power": "8.5kW",
       "PV input": "12000W",
-      "Screen": "7\" HMI",
-      "Warranty": "3 years"
+      "Screen": "7\" HMI"
     },
     "stock": "order",
     "image": "images/product-knox-krypton-12002.webp",
@@ -967,8 +959,7 @@
     "specs": {
       "Power": "10kW",
       "PV input": "13000W",
-      "Screen": "7\" HMI",
-      "Warranty": "3 years"
+      "Screen": "7\" HMI"
     },
     "stock": "order",
     "image": "images/product-knox-krypton-13002.webp",
@@ -982,8 +973,7 @@
     "specs": {
       "Power": "11.5kW",
       "PV input": "15000W",
-      "Screen": "7\" HMI",
-      "Warranty": "3 years"
+      "Screen": "7\" HMI"
     },
     "stock": "order",
     "image": "images/product-knox-krypton-15002.webp",
@@ -1041,8 +1031,7 @@
     "category": "inverters",
     "specs": {
       "Power": "6.6kW",
-      "PV input": "12000W",
-      "Warranty": "5 years"
+      "PV input": "12000W"
     },
     "stock": "order",
     "image": "images/product-knox-zapher-6-6kw.webp",
@@ -1056,8 +1045,7 @@
     "specs": {
       "Power": "9.2kW",
       "PV input": "16000W",
-      "Protection": "IP66",
-      "Warranty": "5 years"
+      "Protection": "IP66"
     },
     "stock": "ready",
     "image": "images/product-knox-zapher-pv16000-9-2kw.webp",
@@ -1070,8 +1058,7 @@
     "category": "inverters",
     "specs": {
       "Power": "11.2kW",
-      "PV input": "18000W",
-      "Warranty": "5 years"
+      "PV input": "18000W"
     },
     "stock": "order",
     "image": "images/product-knox-zapher-11-2kw.webp",
@@ -1085,8 +1072,7 @@
     "specs": {
       "Power": "12kW",
       "PV input": "18000W",
-      "Phase": "3-phase",
-      "Warranty": "5 years"
+      "Phase": "3-phase"
     },
     "stock": "order",
     "image": "images/product-knox-zapher-12kw-3p.webp",
@@ -1100,8 +1086,7 @@
     "specs": {
       "Power": "15kW",
       "PV input": "24000W",
-      "Phase": "3-phase",
-      "Warranty": "5 years"
+      "Phase": "3-phase"
     },
     "stock": "order",
     "image": "images/product-knox-zapher-15kw-3p.webp",
@@ -1115,8 +1100,7 @@
     "specs": {
       "Power": "20kW",
       "PV input": "30000W",
-      "Phase": "3-phase",
-      "Warranty": "5 years"
+      "Phase": "3-phase"
     },
     "stock": "order",
     "image": "images/product-knox-zapher-20kw-3p.webp",
@@ -1130,8 +1114,7 @@
     "specs": {
       "Power": "30kW",
       "PV input": "48000W",
-      "Phase": "3-phase",
-      "Warranty": "5 years"
+      "Phase": "3-phase"
     },
     "stock": "order",
     "image": "images/product-knox-zapher-30kw-3p.webp",
@@ -1145,8 +1128,7 @@
     "specs": {
       "Power": "50kW",
       "PV input": "65000W",
-      "Phase": "3-phase",
-      "Warranty": "5 years"
+      "Phase": "3-phase"
     },
     "stock": "order",
     "image": "images/product-knox-zapher-50kw-3p.webp",
@@ -1159,8 +1141,7 @@
     "category": "batteries",
     "specs": {
       "Voltage": "12V",
-      "Capacity": "1.25kWh",
-      "Warranty": "5 yr replacement"
+      "Capacity": "1.25kWh"
     },
     "stock": "order",
     "image": "images/product-photon-wallx-1-25kwh.png",
@@ -1173,8 +1154,7 @@
     "category": "batteries",
     "specs": {
       "Voltage": "12V",
-      "Capacity": "2.5kWh",
-      "Warranty": "5 yr replacement"
+      "Capacity": "2.5kWh"
     },
     "stock": "order",
     "image": "images/product-photon-wallx-2-5kwh.png",
@@ -1187,8 +1167,7 @@
     "category": "batteries",
     "specs": {
       "Voltage": "24V",
-      "Capacity": "2.6kWh",
-      "Warranty": "5 yr replacement"
+      "Capacity": "2.6kWh"
     },
     "stock": "ready",
     "image": "images/product-photon-wallx-2-6kwh.png",
@@ -1201,8 +1180,7 @@
     "category": "batteries",
     "specs": {
       "Voltage": "24V",
-      "Capacity": "5.2kWh",
-      "Warranty": "5 yr replacement"
+      "Capacity": "5.2kWh"
     },
     "stock": "order",
     "image": "images/product-photon-wallx-5-2kwh-24v.png",
@@ -1215,8 +1193,7 @@
     "category": "batteries",
     "specs": {
       "Voltage": "51V",
-      "Capacity": "5.2kWh",
-      "Warranty": "5 yr replacement"
+      "Capacity": "5.2kWh"
     },
     "stock": "ready",
     "image": "images/product-photon-wallx-5-2kwh-51v.png",
@@ -1229,8 +1206,7 @@
     "category": "batteries",
     "specs": {
       "Voltage": "51.2V",
-      "Capacity": "5.12kWh",
-      "Warranty": "5 yr replacement"
+      "Capacity": "5.12kWh"
     },
     "stock": "order",
     "image": "images/product-photon-wallx-5-12kwh-pro.png",
@@ -1243,8 +1219,7 @@
     "category": "batteries",
     "specs": {
       "Voltage": "51V",
-      "Capacity": "10.4kWh",
-      "Warranty": "5 yr replacement"
+      "Capacity": "10.4kWh"
     },
     "stock": "order",
     "image": "images/product-photon-wallx-10-4kwh.png",
@@ -1257,8 +1232,7 @@
     "category": "batteries",
     "specs": {
       "Voltage": "51V",
-      "Capacity": "16kWh",
-      "Warranty": "5 yr replacement"
+      "Capacity": "16kWh"
     },
     "stock": "order",
     "image": "images/product-photon-wallx-16kwh-pro.png",
@@ -1272,8 +1246,7 @@
     "specs": {
       "Power": "5kW",
       "PV input": "9000W",
-      "Protection": "IP54",
-      "Warranty": "3 yr replacement"
+      "Protection": "IP54"
     },
     "stock": "order",
     "image": "images/product-photon-aero-5kw.png",
@@ -1287,8 +1260,7 @@
     "specs": {
       "Power": "6kW",
       "PV input": "9000W",
-      "Protection": "IP54",
-      "Warranty": "3 yr replacement"
+      "Protection": "IP54"
     },
     "stock": "order",
     "image": "images/product-photon-aero-6-5kw.png",
@@ -1302,8 +1274,7 @@
     "specs": {
       "Power": "8kW",
       "PV input": "15000W",
-      "Protection": "IP54",
-      "Warranty": "3 yr replacement"
+      "Protection": "IP54"
     },
     "stock": "order",
     "image": "images/product-photon-aero-8kw.png",
@@ -1317,8 +1288,7 @@
     "specs": {
       "Power": "10kW",
       "PV input": "15000W",
-      "Protection": "IP54",
-      "Warranty": "3 yr replacement"
+      "Protection": "IP54"
     },
     "stock": "order",
     "image": "images/product-photon-aero-10kw.png",
@@ -1332,8 +1302,7 @@
     "specs": {
       "Power": "12kW",
       "PV input": "15000W",
-      "Protection": "IP54",
-      "Warranty": "3 yr replacement"
+      "Protection": "IP54"
     },
     "stock": "order",
     "image": "images/product-photon-aero-12kw.png",
@@ -1347,8 +1316,7 @@
     "specs": {
       "Power": "1.5kW",
       "PV input": "2500W",
-      "Protection": "IP21",
-      "Warranty": "2 yr replacement"
+      "Protection": "IP21"
     },
     "stock": "order",
     "image": "images/product-photon-pi-eco-1-5kw.png",
@@ -1362,8 +1330,7 @@
     "specs": {
       "Power": "3.5kW",
       "PV input": "5500W",
-      "Protection": "IP21",
-      "Warranty": "2 yr replacement"
+      "Protection": "IP21"
     },
     "stock": "order",
     "image": "images/product-photon-pi-eco-3-5kw.png",
@@ -1377,8 +1344,7 @@
     "specs": {
       "Power": "4.2kW",
       "PV input": "6500W",
-      "Protection": "IP21",
-      "Warranty": "2 yr replacement"
+      "Protection": "IP21"
     },
     "stock": "order",
     "image": "images/product-photon-pi-eco-4-2kw.png",
@@ -1392,8 +1358,7 @@
     "specs": {
       "Power": "6.2kW",
       "PV input": "8500W",
-      "Protection": "IP21",
-      "Warranty": "2 yr replacement"
+      "Protection": "IP21"
     },
     "stock": "order",
     "image": "images/product-photon-pi-eco-6-2kw.png",
@@ -1407,8 +1372,7 @@
     "specs": {
       "Power": "6kW",
       "PV input": "12000W",
-      "Protection": "IP66",
-      "Warranty": "5 yr replacement"
+      "Protection": "IP66"
     },
     "stock": "order",
     "image": "images/product-photon-hpt-6kw.png",
@@ -1422,8 +1386,7 @@
     "specs": {
       "Power": "8kW",
       "PV input": "16000W",
-      "Protection": "IP66",
-      "Warranty": "5 yr replacement"
+      "Protection": "IP66"
     },
     "stock": "order",
     "image": "images/product-photon-sth-8kw-sp.png",
